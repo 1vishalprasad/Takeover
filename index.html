@@ -20,7 +20,6 @@
       --dlof: #a855f7;
       --lof: #10b981;
       --idc: #eab308;
-      --post: #64748b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -100,4 +99,43 @@
     .badge {
       display: inline-block;
       padding: 2px 8px;
-      border-radius: 9
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .badge-bse { background: rgba(245, 158, 11, 0.15); color: var(--bse); }
+    .badge-nse { background: rgba(34, 197, 94, 0.15); color: var(--nse); }
+    .badge-sebi { background: rgba(56, 189, 248, 0.18); color: var(--sebi); }
+    .badge-stage { background: rgba(56, 189, 248, 0.15); color: var(--accent); }
+    .badge-PA { background: rgba(239, 68, 68, 0.18); color: var(--pa); }
+    .badge-DPS { background: rgba(249, 115, 22, 0.18); color: var(--dps); }
+    .badge-DLOF { background: rgba(168, 85, 247, 0.18); color: var(--dlof); }
+    .badge-LOF { background: rgba(16, 185, 129, 0.18); color: var(--lof); }
+    .badge-IDC { background: rgba(234, 179, 8, 0.18); color: var(--idc); }
+    .badge-Post-Offer { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
+    .pdf-link {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .pdf-link:hover { text-decoration: underline; }
+    .empty { text-align: center; padding: 40px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>India Open Offers Tracker</h1>
+        <div class="subtitle">Automated BSE, NSE &amp; SEBI Corporate Filing Feed (SEBI SAST Open Offers Only)</div>
+      </div>
+      <div class="nav-links">
+        <a href="METHODOLOGY.html">Methodology</a>
+        <a href="data/takeovers.csv" download>Download CSV</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search company, symbol,
