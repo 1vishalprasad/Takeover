@@ -55,6 +55,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/BHAGYANGR_07122026175708_SE_NP-F.pdf"
   },
   {
+    "id": "SEBI_2d97dd80c25c",
+    "date": "2026-12-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Advance Multitech Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Advance Multitech Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/advance-multitech-limited_106132.html"
+  },
+  {
+    "id": "SEBI_9e040c991a63",
+    "date": "2026-12-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "SK International Export Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "SK International Export Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/sk-international-export-limited_106127.html"
+  },
+  {
     "id": "NSE_106877488",
     "date": "2026-12-03 11:25:22",
     "source": "NSE",
@@ -66,6 +88,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_03122026112051_KRONOX.zip"
   },
   {
+    "id": "SEBI_adcd3139fac5",
+    "date": "2026-12-03 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Mizzen Ventures Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Mizzen Ventures Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/mizzen-ventures-limited_86688.html"
+  },
+  {
     "id": "NSE_106876513",
     "date": "2026-12-02 11:56:44",
     "source": "NSE",
@@ -75,6 +108,28 @@
     "category": "Updates",
     "headline": "Axis Capital Limited has Submitted to the Exchange a copy of Letter of Offer.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_02122026115207_TBZ.zip"
+  },
+  {
+    "id": "SEBI_2bf7f9883056",
+    "date": "2026-12-02 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "G D Trading and Agencies Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "G D Trading and Agencies Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/g-d-trading-and-agencies-limited_89216.html"
+  },
+  {
+    "id": "SEBI_7bee21f2d200",
+    "date": "2026-12-02 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Quest Flow Controls Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Quest Flow Controls Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/quest-flow-controls-limited_82870.html"
   },
   {
     "id": "NSE_106876056",
@@ -152,6 +207,39 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Citigroup Global Markets India Private Limited (Manager to Open Offer) has submitted to the Exchange a copy of Public Announcement for the attention of the Public Shareholders of Vesuvius India Limited (Target Company) under Regulations 3(1), 4 and 5(1) read with Regulations 13(1), 13(2)(e), 14 and 15(1) and other applicable provisions of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 and subsequent amendment thereto.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_01122026112717_VESUVIUS.zip"
+  },
+  {
+    "id": "SEBI_35792de51084",
+    "date": "2026-12-01 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Foseco India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Foseco India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/foseco-india-limited_100670.html"
+  },
+  {
+    "id": "SEBI_6dbf54f60e29",
+    "date": "2026-12-01 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Foseco Crucible (India) Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Foseco Crucible (India) Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/foseco-crucible-india-limited_97399.html"
+  },
+  {
+    "id": "SEBI_e2065574b8a8",
+    "date": "2026-12-01 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Vesuvius India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Vesuvius India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/vesuvius-india-limited_83290.html"
   },
   {
     "id": "NSE_106873952",
@@ -242,6 +330,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/MEDIASSIST_26112026125837_MAHSpostLOFNPNov262026.pdf"
   },
   {
+    "id": "SEBI_9e08e2317dd3",
+    "date": "2026-11-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Rajkamal Synthetics Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Rajkamal Synthetics Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/rajkamal-synthetics-limited_101384.html"
+  },
+  {
     "id": "NSE_106870224",
     "date": "2026-11-25 12:39:46",
     "source": "NSE",
@@ -284,6 +383,50 @@
     "category": "General Updates",
     "headline": "Tata Steel Limited has informed the Exchange about approval of Open Offer",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_23112026073828_BSENSE.pdf"
+  },
+  {
+    "id": "SEBI_6cf127df52df",
+    "date": "2026-11-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "APL Apollo Tubes Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "APL Apollo Tubes Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/apl-apollo-tubes-limited_105940.html"
+  },
+  {
+    "id": "SEBI_3316043cce2a",
+    "date": "2026-11-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Vaxtex Cotfab Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Vaxtex Cotfab Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/vaxtex-cotfab-limited_105837.html"
+  },
+  {
+    "id": "SEBI_1a2d3b9323a7",
+    "date": "2026-11-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Palm Jewels Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Palm Jewels Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/palm-jewels-limited_50036.html"
+  },
+  {
+    "id": "SEBI_7b5e93352864",
+    "date": "2026-11-21 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jaipan Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jaipan Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/jaipan-industries-limited_105938.html"
   },
   {
     "id": "NSE_106865321",
@@ -330,6 +473,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_13112026113558_Shankara.zip"
   },
   {
+    "id": "SEBI_5af3e24e6190",
+    "date": "2026-11-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kumbhat Financial Services Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kumbhat Financial Services Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/kumbhat-financial-services-limited_105934.html"
+  },
+  {
+    "id": "SEBI_9bec82a29388",
+    "date": "2026-11-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Money Masters Leasing & Finance Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Money Masters Leasing & Finance Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/money-masters-leasing-and-finance-limited_105840.html"
+  },
+  {
     "id": "NSE_106856628",
     "date": "2026-11-12 15:48:26",
     "source": "NSE",
@@ -339,6 +504,17 @@
     "category": "Open Offer",
     "headline": "ICICI Securities Limited has submitted a copy of the Letter of Offer of IIFL Capital Services Limited to the Exchange.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_12112026144529_Dis11.pdf"
+  },
+  {
+    "id": "SEBI_95fc2b736fae",
+    "date": "2026-11-12 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shree OSFM E-Mobility Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shree OSFM E-Mobility Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/shree-osfm-e-mobility-limited_105747.html"
   },
   {
     "id": "NSE_106855485",
@@ -550,6 +726,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/APOLLO_02112026080444_AMS_Update_on_Open_Offer.pdf"
   },
   {
+    "id": "SEBI_40315d58dde1",
+    "date": "2026-11-02 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "AI Champdany Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "AI Champdany Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/nov-2026/ai-champdany-industries-limited_105488.html"
+  },
+  {
     "id": "NSE_106833899",
     "date": "2026-10-29 12:56:21",
     "source": "NSE",
@@ -559,6 +746,61 @@
     "category": "Updates",
     "headline": "ICICI Securities Limited has Submitted to the Exchange a copy of Letter of Offer.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_29102026121942_IIFLCAPS.zip"
+  },
+  {
+    "id": "SEBI_9544c60d44a6",
+    "date": "2026-10-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Rishabh Digha Steel and Allied Products Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Rishabh Digha Steel and Allied Products Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/rishabh-digha-steel-and-allied-products-limited_105561.html"
+  },
+  {
+    "id": "SEBI_0f3686f8cd79",
+    "date": "2026-10-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Natura Hue-Chem Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Natura Hue-Chem Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/natura-hue-chem-limited_105490.html"
+  },
+  {
+    "id": "SEBI_2e8c86a1d5ac",
+    "date": "2026-10-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Hittco Tools Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Hittco Tools Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/hittco-tools-limited_105442.html"
+  },
+  {
+    "id": "SEBI_852096f5a638",
+    "date": "2026-10-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Charms Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Charms Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/charms-industries-limited_105435.html"
+  },
+  {
+    "id": "SEBI_7b5913f4b985",
+    "date": "2026-10-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shaival Reality Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shaival Reality Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/shaival-reality-limited_105425.html"
   },
   {
     "id": "NSE_106823867",
@@ -572,6 +814,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/SHIVAMAUTO_21102026191842_CorrigendumofLetterofOffer21102026Signed.pdf"
   },
   {
+    "id": "SEBI_38102e7a54ba",
+    "date": "2026-10-19 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Genomic Valley Biotech Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Genomic Valley Biotech Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/genomic-valley-biotech-limited_105530.html"
+  },
+  {
     "id": "NSE_106817456",
     "date": "2026-10-14 17:29:00",
     "source": "NSE",
@@ -583,6 +836,39 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/ak_bansal_tcil_com_14102026172848_Newspaper_Advertisement_for_Public_Announcement.pdf"
   },
   {
+    "id": "SEBI_727bbc2b8bf6",
+    "date": "2026-10-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Avishkar Infra Realty Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Avishkar Infra Realty Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/avishkar-infra-realty-limited_105282.html"
+  },
+  {
+    "id": "SEBI_d5ab1cec0780",
+    "date": "2026-10-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Comrade Appliances Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Comrade Appliances Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/comrade-appliances-limited_105246.html"
+  },
+  {
+    "id": "SEBI_7c361c536815",
+    "date": "2026-10-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Frontier Capital Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Frontier Capital Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/frontier-capital-limited_105219.html"
+  },
+  {
     "id": "NSE_106814486",
     "date": "2026-10-12 16:32:09",
     "source": "NSE",
@@ -592,6 +878,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Corporate Professionals Capital Private Limited has Submitted to the Exchange a copy of post offer advertisement in terms of Regulation 18(12) of Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 (SEBI (SAST) Regulations, 2011 to the shareholders of Shankara Building Products Limited (SBPL or TC or Target Company.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_12102026162141_SHANKARA.zip"
+  },
+  {
+    "id": "SEBI_c466eca666e6",
+    "date": "2026-10-12 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Inani Securities Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Inani Securities Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/inani-securities-limited_105194.html"
   },
   {
     "id": "NSE_106812274",
@@ -638,6 +935,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_05102026105341_APOLLO.zip"
   },
   {
+    "id": "SEBI_bcb1f610a244",
+    "date": "2026-10-05 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Hiliks Technologies Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Hiliks Technologies Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/hiliks-technologies-limited_105043.html"
+  },
+  {
     "id": "NSE_106805957",
     "date": "2026-10-02 11:49:13",
     "source": "NSE",
@@ -647,6 +955,17 @@
     "category": "General Updates",
     "headline": "Premier Explosives Limited has informed the Exchange about Newspaper Publication of the Recommendations of the Committee of Independent Directors under Regulation 26(7) of SEBI (SAST) Regulations, 2011, on open offer to Public Shareholders of Premier Explosives Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/PREMEXPLN_02102026114804_BSENSEIDCRecomNewspaperPublication02102026.pdf"
+  },
+  {
+    "id": "SEBI_583963d26a89",
+    "date": "2026-10-01 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Premier Explosives Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Premier Explosives Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/oct-2026/premier-explosives-limited_102788.html"
   },
   {
     "id": "NSE_106802912",
@@ -682,6 +1001,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_30092026112715_GTECJAINX.zip"
   },
   {
+    "id": "SEBI_dec304337549",
+    "date": "2026-09-30 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Prabhhans Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Prabhhans Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/prabhhans-industries-limited_105120.html"
+  },
+  {
     "id": "NSE_106799582",
     "date": "2026-09-29 11:21:17",
     "source": "NSE",
@@ -691,6 +1021,28 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Navigant Corporate Advisors Limited has Submitted to the Exchange a copy of Public Announcement under Regulation 3(1) and 3(3) read with Regulations 13, 14 and 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended for the attention of the equity shareholders of the G-TEC JAINX EDUCATION LIMITED (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_29092026111607_GTECJAINX.zip"
+  },
+  {
+    "id": "SEBI_35ed976244b4",
+    "date": "2026-09-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shree Krishna Jute Products Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shree Krishna Jute Products Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/shree-krishna-jute-products-limited_104842.html"
+  },
+  {
+    "id": "SEBI_c3c39d130a3e",
+    "date": "2026-09-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Technojet Consultants Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Technojet Consultants Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/technojet-consultants-limited_104593.html"
   },
   {
     "id": "NSE_106798425",
@@ -704,6 +1056,83 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/HITECHCORP_28092026181316_Reg_30__DPA_disclosure.pdf"
   },
   {
+    "id": "SEBI_927793548005",
+    "date": "2026-09-28 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "G-Tec Jainx Education Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "G-Tec Jainx Education Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/g-tec-jainx-education-limited_104783.html"
+  },
+  {
+    "id": "SEBI_a04d6aaa3e5b",
+    "date": "2026-09-28 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Tusaldah Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Tusaldah Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/tusaldah-limited_104741.html"
+  },
+  {
+    "id": "SEBI_c3a2a5d3514f",
+    "date": "2026-09-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Oscar Global Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Oscar Global Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/oscar-global-limited_104679.html"
+  },
+  {
+    "id": "SEBI_b863c3fcff51",
+    "date": "2026-09-21 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kapil Raj Finance Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kapil Raj Finance Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/kapil-raj-finance-limited_104631.html"
+  },
+  {
+    "id": "SEBI_a17f2264c9fc",
+    "date": "2026-09-18 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Oseaspre Consultants Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Oseaspre Consultants Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/oseaspre-consultants-limited_104623.html"
+  },
+  {
+    "id": "SEBI_901ac38efdbf",
+    "date": "2026-09-18 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "D. D. VENTURES LIMITED",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "D. D. VENTURES LIMITED",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/d-d-ventures-limited_104591.html"
+  },
+  {
+    "id": "SEBI_190be5636938",
+    "date": "2026-09-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "GSL Securities Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "GSL Securities Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/gsl-securities-limited_104553.html"
+  },
+  {
     "id": "NSE_106781081",
     "date": "2026-09-15 20:44:06",
     "source": "NSE",
@@ -715,6 +1144,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/TBZ_15092026204341_20260915_Regulation_30_Draft_Letter_of_Offer_LH.pdf"
   },
   {
+    "id": "SEBI_e0f90490ceb0",
+    "date": "2026-09-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Mayur Leather Products Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Mayur Leather Products Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/mayur-leather-products-limited_104505.html"
+  },
+  {
+    "id": "SEBI_0f44151da7e1",
+    "date": "2026-09-09 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Niks Technology Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Niks Technology Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/niks-technology-limited_104352.html"
+  },
+  {
     "id": "NSE_106774344",
     "date": "2026-09-08 12:20:54",
     "source": "NSE",
@@ -724,6 +1175,17 @@
     "category": "Updates",
     "headline": "Sundae Capital Advisors Private Limited has Submitted to the Exchange a copy of Update on the Open Offer given by Marwadi Chandarana Intermediaries Brokers Private Limited (Acquirer) to the shareholders of Trucap Finance Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_08092026121733_TRUCAP.pdf"
+  },
+  {
+    "id": "SEBI_437db189b772",
+    "date": "2026-09-08 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Arnold Holdings Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Arnold Holdings Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/sep-2026/arnold-holdings-limited_104571.html"
   },
   {
     "id": "NSE_106773429",
@@ -847,6 +1309,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/KSHITIJPOL_31082026140022_NP.pdf"
   },
   {
+    "id": "SEBI_aa0b2ed951ae",
+    "date": "2026-08-31 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Tribhovandas Bhimji Zaveri Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Tribhovandas Bhimji Zaveri Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/tribhovandas-bhimji-zaveri-limited_104204.html"
+  },
+  {
+    "id": "SEBI_f26202a76af9",
+    "date": "2026-08-31 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "ISHAAN INFRASTRUCTURES AND SHELTERS LIMITED",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "ISHAAN INFRASTRUCTURES AND SHELTERS LIMITED",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/ishaan-infrastructures-and-shelters-limited_104122.html"
+  },
+  {
     "id": "NSE_106760916",
     "date": "2026-08-28 22:48:17",
     "source": "NSE",
@@ -869,6 +1353,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_28082026191203_Kronox.zip"
   },
   {
+    "id": "SEBI_46c9158b86d3",
+    "date": "2026-08-27 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kenrik Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kenrik Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/kenrik-industries-limited_104348.html"
+  },
+  {
     "id": "NSE_106756862",
     "date": "2026-08-26 10:13:24",
     "source": "NSE",
@@ -878,6 +1373,17 @@
     "category": "Copy of Newspaper Publication",
     "headline": "Gandhi Special Tubes Limited has informed the Exchange about Copy of Newspaper Publication- Dispatch of Letter of Offer and Tender Form",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/GANDHITUBE_26082026101250_Dispatch_Letter___LOF_SCKK.pdf"
+  },
+  {
+    "id": "SEBI_93331386b643",
+    "date": "2026-08-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Aar Shyam India Investment Company Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Aar Shyam India Investment Company Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/aar-shyam-india-investment-company-limited_103900.html"
   },
   {
     "id": "NSE_106753379",
@@ -935,6 +1441,61 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_20082026121825_NIRAJ.zip"
   },
   {
+    "id": "SEBI_6c2c4d1d762b",
+    "date": "2026-08-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kronox Lab Sciences Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kronox Lab Sciences Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/kronox-lab-sciences-limited_103840.html"
+  },
+  {
+    "id": "SEBI_c35433d4774a",
+    "date": "2026-08-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "The South India Paper Mills Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "The South India Paper Mills Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/the-south-india-paper-mills-limited_103827.html"
+  },
+  {
+    "id": "SEBI_f826cac19f79",
+    "date": "2026-08-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jay Kailash Namkeen Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jay Kailash Namkeen Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/jay-kailash-namkeen-limited_103655.html"
+  },
+  {
+    "id": "SEBI_a6cff65bba69",
+    "date": "2026-08-10 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "ACI Infocom Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "ACI Infocom Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/aci-infocom-limited_103477.html"
+  },
+  {
+    "id": "SEBI_ee2d2594b960",
+    "date": "2026-08-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kuber Udyog Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kuber Udyog Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/kuber-udyog-limited_103458.html"
+  },
+  {
     "id": "NSE_106726808",
     "date": "2026-08-05 17:29:29",
     "source": "NSE",
@@ -944,6 +1505,17 @@
     "category": "Outcome of Board Meeting",
     "headline": "Spandana Sphoorty Financial Limited has informed the Exchange regarding Outcome of Board Meeting held on August 05, 2026, Pursuant to Regulation 30 read with Schedule III of the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 ( Listing Regulations ), we wish to inform you that the Board of Directors of the Company in its meeting held today i.e. August 5, 2026, has, inter-alia, considered and approved making of the first and final call on the partly paid-up equity shares of &#8377;115.00 per share (comprising &#8377;5.00/- towards face value and &#8377;110.00/- towards premium), on outstanding partly paid-up equity shares of face value of &#8377;10 each, issued by the Company on a rights basis, pursuant to its Letter of Offer dated July 18, 2025. The Board has fixed Wednesday, August 19, 2026, as the record date for the purpose of determining the holders of such partly paid-up equity shares having ISIN IN9572J01019 to whom the First and Final Call notice would be sent.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/SPANDANA_05082026172855_SEoutcome05082026.pdf"
+  },
+  {
+    "id": "SEBI_176babac576e",
+    "date": "2026-08-05 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Pasupati Fincap Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Pasupati Fincap Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/aug-2026/pasupati-fincap-limited_103381.html"
   },
   {
     "id": "NSE_106719929",
@@ -979,6 +1551,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_30072026161110_NIRAJ.zip"
   },
   {
+    "id": "SEBI_c431a17c8c73",
+    "date": "2026-07-30 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "RR Metalmakers India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "RR Metalmakers India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/rr-metalmakers-india-limited_103391.html"
+  },
+  {
     "id": "NSE_106716139",
     "date": "2026-07-29 20:15:38",
     "source": "NSE",
@@ -999,6 +1582,28 @@
     "category": "Updates",
     "headline": "Navigant Corporate Advisors Ltd  has submitted to  the Exchange a copy of Recommendation of the committee of Independent Directors ( IDC) on the open offer to the shareholders of the company under Regulation 26(7) of the SEBI (SAST) Regulations, 2011 and Subsequent amendments thereto. (SEBI(SAST) Regulations, )",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_29072026182744_29072026160902_NIRAJ1.zip"
+  },
+  {
+    "id": "SEBI_010b65a2a1c1",
+    "date": "2026-07-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "ECS Biztech Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "ECS Biztech Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/ecs-biztech-limited_103108.html"
+  },
+  {
+    "id": "SEBI_ad4b42e6b69c",
+    "date": "2026-07-28 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Ramgopal Polytex Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Ramgopal Polytex Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/ramgopal-polytex-limited_103088.html"
   },
   {
     "id": "NSE_106712376",
@@ -1023,6 +1628,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_27072026163619_BLISSGVS.zip"
   },
   {
+    "id": "SEBI_eca3ae9eccbe",
+    "date": "2026-07-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Onyx Biotec Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Onyx Biotec Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/onyx-biotec-limited_103055.html"
+  },
+  {
+    "id": "SEBI_0f3cb164bbd8",
+    "date": "2026-07-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "India Cements Capital Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "India Cements Capital Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/india-cements-capital-limited_103051.html"
+  },
+  {
     "id": "NSE_106708147",
     "date": "2026-07-23 16:20:12",
     "source": "NSE",
@@ -1043,6 +1670,17 @@
     "category": "Copy of Newspaper Publication",
     "headline": "Bliss GVS Pharma Limited has informed the Exchange about Copy of Newspaper Publications containing recommendation of the Committee of Independent Directors.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/BLISSGVS_23072026152044_Intimation_of_Publication_of_Recommendations_.pdf"
+  },
+  {
+    "id": "SEBI_f43705bd9882",
+    "date": "2026-07-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Mitshi India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Mitshi India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/mitshi-india-limited_103094.html"
   },
   {
     "id": "NSE_106707037",
@@ -1188,6 +1826,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/ANURAS_18072026194252_ARILSLDSTX20260718033NewspaperAdvertisement.pdf"
   },
   {
+    "id": "SEBI_d6368d4398ad",
+    "date": "2026-07-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Mahan Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Mahan Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/mahan-industries-limited_102894.html"
+  },
+  {
     "id": "NSE_106699160",
     "date": "2026-07-15 19:22:10",
     "source": "NSE",
@@ -1197,6 +1846,28 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Corporate Professionals Capital Private Ltd  has submitted to  the Exchange a copy of Public Announcement under Regulation 3(1) Read with Regulation 3(3), Regulation 3(2) and Regulation 4 Read with Regulations 15(1) of SEBI (SAST) Regulations, 2011 and Subsequent Amendment thereto for the attention of public shareholders of the company.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_15072026190443_SHANKARA.zip"
+  },
+  {
+    "id": "SEBI_95f61b9c5cbe",
+    "date": "2026-07-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shankara Building Products Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shankara Building Products Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/shankara-building-products-limited_102968.html"
+  },
+  {
+    "id": "SEBI_6070dc49a7fb",
+    "date": "2026-07-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jai Mata Glass Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jai Mata Glass Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/jai-mata-glass-limited_102798.html"
   },
   {
     "id": "NSE_106696086",
@@ -1254,6 +1925,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_07072026183547_SANGINITA.pdf"
   },
   {
+    "id": "SEBI_abf9ef4a2665",
+    "date": "2026-07-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "KKalpana Plastick Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "KKalpana Plastick Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/kkalpana-plastick-limited_102695.html"
+  },
+  {
+    "id": "SEBI_5264a852c750",
+    "date": "2026-07-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Ahimsa Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Ahimsa Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jul-2026/ahimsa-industries-limited_102676.html"
+  },
+  {
     "id": "NSE_106681629",
     "date": "2026-06-30 17:07:14",
     "source": "NSE",
@@ -1276,6 +1969,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/lkwalimbe_bajajauto_co_in_30062026154426_Newspaper_Dispatch_with_clippings_DSC.pdf"
   },
   {
+    "id": "SEBI_0671617bd678",
+    "date": "2026-06-30 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "AMPL Capital Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "AMPL Capital Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/ampl-capital-limited_102483.html"
+  },
+  {
     "id": "NSE_106679842",
     "date": "2026-06-29 17:57:00",
     "source": "NSE",
@@ -1296,6 +2000,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Sundae Capital Advisors Private Limited has Submitted to the Exchange a copy of Interim order of The Hon ble SAT in the matter of Open Offer given by Marwadi Chandarana Intermediaries Brokers Private Limited (Acquirer) to the shareholders of Trucap Finance Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_29062026120914_openoffer.pdf"
+  },
+  {
+    "id": "SEBI_0767331aec4c",
+    "date": "2026-06-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Antariksh Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Antariksh Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/antariksh-industries-limited_102453.html"
   },
   {
     "id": "NSE_106670931",
@@ -1342,6 +2057,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_19062026122743_RBLBANK.zip"
   },
   {
+    "id": "SEBI_764e4ba72b52",
+    "date": "2026-06-18 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Colinz Laboratories Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Colinz Laboratories Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/colinz-laboratories-limited_102224.html"
+  },
+  {
     "id": "NSE_106666020",
     "date": "2026-06-17 20:45:30",
     "source": "NSE",
@@ -1373,6 +2099,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Navigant Coporate Advisors Ltd has submitted to  the Exchange a copy of PUBLIC ANNOUNCEMENT UNDER REGULATION 3(1) READ WITH REGULATION 13 AND REGULATION 14 AND REGULATION 15(1) OF SEBI (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011 FOR THE ATTENTION OF THE EQUITY SHAREHOLDERS OF the company",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_16062026183341_NIRAJ.zip"
+  },
+  {
+    "id": "SEBI_610ab3b8c652",
+    "date": "2026-06-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Niraj Cement Structurals Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Niraj Cement Structurals Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/niraj-cement-structurals-limited_102182.html"
   },
   {
     "id": "NSE_106663670",
@@ -1428,6 +2165,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "J.P. Morgan India Pvt Ltd  has informed to the Exchange regarding Disclosure of number of Equity Shares tendered in connection with the Open Offer.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/vipulr_11062026200242_11062026183414_RBLBANK.pdf"
+  },
+  {
+    "id": "SEBI_2db129a1f682",
+    "date": "2026-06-11 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Duke Offshore Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Duke Offshore Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/duke-offshore-limited_102091.html"
   },
   {
     "id": "NSE_106660140",
@@ -1516,6 +2264,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "D & A Financial Services (P) Ltd (Manager to the Offer) has submitted to the Exchange a copy of Advertisement under Regulation 18(7) in terms of SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 2011 to the shareholders of Grand Foundry Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_08062026113531_GFSTEELS.zip"
+  },
+  {
+    "id": "SEBI_001129085ad8",
+    "date": "2026-06-08 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Parmax Pharma Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Parmax Pharma Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/parmax-pharma-limited_101931.html"
   },
   {
     "id": "NSE_106656303",
@@ -1694,6 +2453,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_02062026105936_bliss.pdf"
   },
   {
+    "id": "SEBI_e48b672f3829",
+    "date": "2026-06-02 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Reliable Ventures India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Reliable Ventures India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jun-2026/reliable-ventures-india-limited_101838.html"
+  },
+  {
     "id": "NSE_106651586",
     "date": "2026-06-01 20:03:25",
     "source": "NSE",
@@ -1826,6 +2596,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/SANGINITA_26052026171552_Letter_NSE_ID_Committee_Cons.pdf"
   },
   {
+    "id": "SEBI_1326d802aaa7",
+    "date": "2026-05-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Trio Mercantile And Trading Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Trio Mercantile And Trading Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/trio-mercantile-and-trading-limited_101758.html"
+  },
+  {
     "id": "NSE_106640153",
     "date": "2026-05-25 20:23:17",
     "source": "NSE",
@@ -1857,6 +2638,17 @@
     "category": "Press Release",
     "headline": "Anupam Rasayan India Limited has informed the Exchange regarding a press release titled  Anupam Rasayan India Limited enters into a definitive agreement to acquire equity stake  and Open Offer to the public shareholders of Bliss GVS Pharma Limited\".",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/ANURAS_23052026210040_ARILSLDSTX20260523015PressRelease.pdf"
+  },
+  {
+    "id": "SEBI_873d5ddb971f",
+    "date": "2026-05-23 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Bliss GVS Pharma Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Bliss GVS Pharma Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/bliss-gvs-pharma-limited_101599.html"
   },
   {
     "id": "NSE_106636605",
@@ -1903,6 +2695,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_20052026180041_STYLAMIND.zip"
   },
   {
+    "id": "SEBI_ac6270f5c33a",
+    "date": "2026-05-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Devinsu Trading Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Devinsu Trading Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/devinsu-trading-limited_101084.html"
+  },
+  {
     "id": "NSE_106629939",
     "date": "2026-05-19 18:25:09",
     "source": "NSE",
@@ -1912,6 +2715,28 @@
     "category": "Change in Management",
     "headline": "In view of change in role of Shri Sushil Dugar from Chief Operating Officer (Logistics Services) to Officer on Special Duty with effect from 19th May, 2026, he has ceased to be part of the Senior Management of Balmer Lawrie & Co. Ltd. as defined under Regulation 16(1)(d) of the Listing Regulations.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/BALMLAWRIE_19052026182457_SignedSEDeclaration.pdf"
+  },
+  {
+    "id": "SEBI_796adbad8eff",
+    "date": "2026-05-19 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Lippi Systems Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Lippi Systems Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/lippi-systems-limited_101511.html"
+  },
+  {
+    "id": "SEBI_aa86b53efe2e",
+    "date": "2026-05-19 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Lippi Systems Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Lippi Systems Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/lippi-systems-limited_101510.html"
   },
   {
     "id": "NSE_106624599",
@@ -1945,6 +2770,39 @@
     "category": "General Updates",
     "headline": "Intimation regarding receipt of Post Open Offer Advertisement issued by Magnum under SEBI (Substantial Acquisition of Shares & Takeovers) Regulations, 2011",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/Magnum_15052026152544_SEIntimation15052026signed.pdf"
+  },
+  {
+    "id": "SEBI_559c17ab4e5a",
+    "date": "2026-05-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Cubical Financial Services Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Cubical Financial Services Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/cubical-financial-services-limited_101572.html"
+  },
+  {
+    "id": "SEBI_f463a9be549c",
+    "date": "2026-05-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Dolphin Medical Services Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Dolphin Medical Services Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/dolphin-medical-services-limited_101481.html"
+  },
+  {
+    "id": "SEBI_e30f9084a1bc",
+    "date": "2026-05-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Noble Polymers Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Noble Polymers Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/noble-polymers-limited_101438.html"
   },
   {
     "id": "NSE_106620528",
@@ -2024,6 +2882,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_07052026175519_INDOBORAX.zip"
   },
   {
+    "id": "SEBI_ec757ab84bba",
+    "date": "2026-05-07 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "IIFL Capital Services Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "IIFL Capital Services Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/iifl-capital-services-limited_101313.html"
+  },
+  {
+    "id": "SEBI_f0814655a3ba",
+    "date": "2026-05-06 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Accord Synergy Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Accord Synergy Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/may-2026/accord-synergy-limited_101296.html"
+  },
+  {
     "id": "NSE_106607836",
     "date": "2026-05-04 11:41:41",
     "source": "NSE",
@@ -2077,6 +2957,17 @@
     "category": "Updates",
     "headline": "Kotak Mahindra Capital Company Ltd has submitted to  the Exchange a copy of offer opening adertisement under Regulation 18(7) of the SEBI (SAST) Regulations, 2011, as amended (SEBI (SAST) Regulations) and corrigendum to the detailed public statement for the attention of the public shareholders of the company.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_22042026152126_KWIL.zip"
+  },
+  {
+    "id": "SEBI_74ab646c9762",
+    "date": "2026-04-28 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Fabino Enterprises Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Fabino Enterprises Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/fabino-enterprises-limited_101156.html"
   },
   {
     "id": "NSE_106601060",
@@ -2189,6 +3080,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_21042026134033_Stylam.zip"
   },
   {
+    "id": "SEBI_89f67100220c",
+    "date": "2026-04-21 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Rikhav Securities Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Rikhav Securities Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/rikhav-securities-limited_101173.html"
+  },
+  {
     "id": "NSE_106594099",
     "date": "2026-04-20 13:23:27",
     "source": "NSE",
@@ -2198,6 +3100,28 @@
     "category": "Copy of Newspaper Publication",
     "headline": "Newspaper Advertisement   Recommendations of the Committee of Independent Directors ( IDC ) on Open Offer.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/STYLAMIND_20042026132258_Newspaper_Intimation_Stx.pdf"
+  },
+  {
+    "id": "SEBI_2e4d6ed9883a",
+    "date": "2026-04-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jindal Leasefin Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jindal Leasefin Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/jindal-leasefin-limited_101025.html"
+  },
+  {
+    "id": "SEBI_bc6e8d3c42ce",
+    "date": "2026-04-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "TMT (India) Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "TMT (India) Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/tmt-india-limited_101021.html"
   },
   {
     "id": "NSE_106592528",
@@ -2253,6 +3177,17 @@
     "category": "Copy of Newspaper Publication",
     "headline": "We hereby inform the Exchange the Newspaper Advertisement for dispatch of First and Final reminder cum Forfeiture Notice for the payment of First and Final call money on the outstanding Partly Paid -Up Equity shares of the Company issued and allotted on rights basis, pursuant to the letter of offer dated May 22, 2025. Detailed letter is enclosed.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/SHRIRAMEPC_15042026162647_Signed_letter_to_SE_FirstandFinalCallNoticeNewsad_15042026.pdf"
+  },
+  {
+    "id": "SEBI_f3264489e7fe",
+    "date": "2026-04-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Sharp India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Sharp India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/sharp-india-limited_100926.html"
   },
   {
     "id": "NSE_106588493",
@@ -2407,6 +3342,17 @@
     "category": "Updates",
     "headline": "Kotak Mahindra Capital Company ltd has informed the Exchange that in relation to the Open Offer Nil Equity Shares, have been tendered in the Open Offer Escrow Demat Account namely \"MIIPL MANAPPURAM FINANCE OPEN OFFER ESCROW DEMAT ACCOUNT\" opened with Ventura Securities Ltd bearing depository participant identification number IN303116 and the client identification number 15544837 , as per Open Offer Escrow Demat Account statement received by the Manager to the Open Offer from Ventura Securities Ltd, as at 17:01:33 on April 9, 2026.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_09042026181713_MANAPPURAM1.pdf"
+  },
+  {
+    "id": "SEBI_bf93f9160ad4",
+    "date": "2026-04-09 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Senthil Infotek Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Senthil Infotek Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/apr-2026/senthil-infotek-limited_100833.html"
   },
   {
     "id": "NSE_106583995",
@@ -2585,6 +3531,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/IHFL_27032026225031_SCL_Final_approval_intimation_27Mar2026.pdf"
   },
   {
+    "id": "SEBI_2c030870e779",
+    "date": "2026-03-27 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Midland polymers Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Midland polymers Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/midland-polymers-limited_100676.html"
+  },
+  {
+    "id": "SEBI_c2fa92b2f000",
+    "date": "2026-03-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Krishna Capital and Securities Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Krishna Capital and Securities Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/krishna-capital-and-securities-limited_100671.html"
+  },
+  {
     "id": "NSE_106568007",
     "date": "2026-03-25 17:22:26",
     "source": "NSE",
@@ -2640,6 +3608,72 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_20032026161732_KESORAMIND.zip"
   },
   {
+    "id": "SEBI_7f66c79b9e9f",
+    "date": "2026-03-18 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Sarda Proteins Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Sarda Proteins Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/sarda-proteins-limited_100530.html"
+  },
+  {
+    "id": "SEBI_72b194f008f6",
+    "date": "2026-03-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Rekvina Laboratories Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Rekvina Laboratories Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/rekvina-laboratories-limited_101356.html"
+  },
+  {
+    "id": "SEBI_7b79afd585c6",
+    "date": "2026-03-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "SANGINITA CHEMICALS LIMITED",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "SANGINITA CHEMICALS LIMITED",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/sanginita-chemicals-limited_100567.html"
+  },
+  {
+    "id": "SEBI_24c6a6b457d2",
+    "date": "2026-03-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Oxford Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Oxford Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/oxford-industries-limited_100467.html"
+  },
+  {
+    "id": "SEBI_aa0adabbcbc1",
+    "date": "2026-03-12 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Nilachal Refractories Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Nilachal Refractories Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/nilachal-refractories-limited_100284.html"
+  },
+  {
+    "id": "SEBI_0d78936f0425",
+    "date": "2026-03-11 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "RGF Capital Markets Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "RGF Capital Markets Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/rgf-capital-markets-limited_100261.html"
+  },
+  {
     "id": "NSE_106553653",
     "date": "2026-03-10 11:57:39",
     "source": "NSE",
@@ -2673,6 +3707,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_lshetty_04032026082608_PublicAnn_grandfoundary.zip"
   },
   {
+    "id": "SEBI_da4ef699a30a",
+    "date": "2026-03-03 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Grand Foundry Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Grand Foundry Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/mar-2026/grand-foundry-limited_100193.html"
+  },
+  {
     "id": "NSE_106546829",
     "date": "2026-02-27 18:11:14",
     "source": "NSE",
@@ -2704,6 +3749,28 @@
     "category": "Updates",
     "headline": "Mark Corporate Advisors Private Limited as Submitted to the Exchange a Copy of Offer opening Public Announcement Under Regulation 18(7) of Securities And Exchange Board of India (Substantial Acquisition of Shares And Takeovers) Regulations, 2011, As Amended for the attention of the eligible equity shareholders of the company",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_25022026183840_KESORAMIND.zip"
+  },
+  {
+    "id": "SEBI_aba9f57621a9",
+    "date": "2026-02-25 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Baba Arts Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Baba Arts Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/baba-arts-limited_100079.html"
+  },
+  {
+    "id": "SEBI_4ecf8cfacb21",
+    "date": "2026-02-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Iykot Hitech Toolroom Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Iykot Hitech Toolroom Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/iykot-hitech-toolroom-limited_100114.html"
   },
   {
     "id": "NSE_106541346",
@@ -2748,6 +3815,17 @@
     "category": "Copy of Newspaper Publication",
     "headline": "Kesoram Industries Limited has informed the Exchange about Copy of Newspaper Publication for the Recommendations of the Committee of Independent Directors ( IDC ) of Kesoram Industries Limited ( Target Company ) under Regulation 26(7) of SEBI (SAST) Regulations, 2011 on the Open Offer made by Frontier Warehousing Limited  ( Acquirer ) to the public shareholders of the Target Company",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/KESORAMIND_20022026153908_Reg47.pdf"
+  },
+  {
+    "id": "SEBI_c767f64d16cf",
+    "date": "2026-02-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Novartis India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Novartis India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/novartis-india-limited_100226.html"
   },
   {
     "id": "NSE_106539415",
@@ -2827,6 +3905,50 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_lshetty_16022026074605_KWILOpenOffee.zip"
   },
   {
+    "id": "SEBI_a2fc696c0e19",
+    "date": "2026-02-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Tejassvi Aaharam Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Tejassvi Aaharam Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/tejassvi-aaharam-limited_99786.html"
+  },
+  {
+    "id": "SEBI_5b7929470b0a",
+    "date": "2026-02-16 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Kwality Walls (India) Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Kwality Walls (India) Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/kwality-walls-india-limited_99773.html"
+  },
+  {
+    "id": "SEBI_fd55a6013b15",
+    "date": "2026-02-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "AVI Products India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "AVI Products India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/avi-products-india-limited_99775.html"
+  },
+  {
+    "id": "SEBI_5ea9697b5c90",
+    "date": "2026-02-13 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shantai Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shantai Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/shantai-industries-limited_99811.html"
+  },
+  {
     "id": "NSE_106532341",
     "date": "2026-02-12 18:30:12",
     "source": "NSE",
@@ -2904,6 +4026,39 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_10022026111315_Letter.pdf"
   },
   {
+    "id": "SEBI_15c42c1c7bc5",
+    "date": "2026-02-10 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Ortin Global Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Ortin Global Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/ortin-global-limited_99777.html"
+  },
+  {
+    "id": "SEBI_7e0102e7fd65",
+    "date": "2026-02-10 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Shah Foods Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Shah Foods Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/shah-foods-limited_99751.html"
+  },
+  {
+    "id": "SEBI_dc8e15721713",
+    "date": "2026-02-10 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Purple Finance Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Purple Finance Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/purple-finance-limited_99721.html"
+  },
+  {
     "id": "NSE_106526822",
     "date": "2026-02-09 18:49:39",
     "source": "NSE",
@@ -2935,6 +4090,17 @@
     "category": "Open Offer",
     "headline": "JM Financial Ltd (Manager to the Open Offer) has submitted to the Exchange a copy of Disclosure of number of Equity Shares tendered in connection with the Open Offer to the public shareholders of Aadhar Housing Finance Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_06022026113041_Aadhar.pdf"
+  },
+  {
+    "id": "SEBI_7953c73efe16",
+    "date": "2026-02-05 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jauss Polymers Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jauss Polymers Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/feb-2026/jauss-polymers-limited_99601.html"
   },
   {
     "id": "NSE_106520267",
@@ -2992,6 +4158,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_02022026183238_AADHARHFC.pdf"
   },
   {
+    "id": "SEBI_3dd9d6906f06",
+    "date": "2026-01-31 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Grameva Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Grameva Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/grameva-limited_99440.html"
+  },
+  {
     "id": "NSE_106514020",
     "date": "2026-01-30 22:46:56",
     "source": "NSE",
@@ -3023,6 +4200,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Axis Capital Limited has Submitted to the Exchange a copy of post offer advertisement under Regulation 18(12) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended (SEBI (SAST) Regulations for the attention of the public shareholders of the Shree Digvijay Cement Co. Ltd (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_30012026111256_Shree.pdf"
+  },
+  {
+    "id": "SEBI_2e0c40586ab5",
+    "date": "2026-01-30 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "SJ Corporation Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "SJ Corporation Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/sj-corporation-limited_99443.html"
   },
   {
     "id": "NSE_106511470",
@@ -3124,6 +4312,50 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_27012026102905_LOF.pdf"
   },
   {
+    "id": "SEBI_089fddad260d",
+    "date": "2026-01-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Switching Technologies Gunther Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Switching Technologies Gunther Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/switching-technologies-gunther-limited_99374.html"
+  },
+  {
+    "id": "SEBI_a259432bc57d",
+    "date": "2026-01-22 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Swarnsarita Jewels India Ltd",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Swarnsarita Jewels India Ltd",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/swarnsarita-jewels-india-ltd_99301.html"
+  },
+  {
+    "id": "SEBI_fb1143c5c5ed",
+    "date": "2026-01-21 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Jolly Plastic Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Jolly Plastic Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/jolly-plastic-industries-limited_99231.html"
+  },
+  {
+    "id": "SEBI_31c38491f732",
+    "date": "2026-01-21 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Photon Capital Advisors Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Photon Capital Advisors Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/photon-capital-advisors-limited_99229.html"
+  },
+  {
     "id": "NSE_106502729",
     "date": "2026-01-20 22:29:26",
     "source": "NSE",
@@ -3144,6 +4376,17 @@
     "category": "Updates",
     "headline": "Restaurant Brands Asia Limited has informed the Exchange regarding 'Receipt of Public announcement in relation to open offer.'",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/RBA_20012026221720_Finalupload.pdf"
+  },
+  {
+    "id": "SEBI_598ebc8cbd97",
+    "date": "2026-01-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Restaurant Brands Asia Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Restaurant Brands Asia Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/restaurant-brands-asia-limited_99481.html"
   },
   {
     "id": "NSE_106500194",
@@ -3210,6 +4453,28 @@
     "category": "Copy of Newspaper Publication",
     "headline": "We are hereby submitting the copies of the Addendum to the Letter of Offer dated December 17, 2025 published today in the following newspapers: 1. Financial Express (English National Daily Newspaper with wide circulation), 2. Jansatta (Hindi National Daily Newspaper with wide circulation), 3. Nava Telangana (Telugu daily newspaper with wide circulation, telugu being the regional language of Telangana, where our registered office is situated.)",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/VINEETLAB_14012026114348_Upload.pdf"
+  },
+  {
+    "id": "SEBI_e75c3012f6ec",
+    "date": "2026-01-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Pankaj Polymers Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Pankaj Polymers Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/pankaj-polymers-limited_99092.html"
+  },
+  {
+    "id": "SEBI_b4bbef07cc60",
+    "date": "2026-01-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Simandhar Impex Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Simandhar Impex Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/simandhar-impex-limited_99070.html"
   },
   {
     "id": "NSE_106493657",
@@ -3289,6 +4554,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_06012026144643_STYLAMIND2.zip"
   },
   {
+    "id": "SEBI_52d55876e73e",
+    "date": "2026-01-06 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Glittek Granites Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Glittek Granites Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/glittek-granites-limited_99055.html"
+  },
+  {
     "id": "NSE_106487142",
     "date": "2026-01-05 09:34:47",
     "source": "NSE",
@@ -3298,6 +4574,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Grow House Wealth Management Pvt Ltd has submitted to the Exchange a copy of Public Announcement under the provisions of Regulations 3(1) and 4 read with Regulations 13(1), 14 and 15(1) of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, and subsequent amendments thereto for the attention of the public shareholders of LCC Infotech Ltd (\"Target Company\")",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_lshetty_05012026093318_Letter_GHW.zip"
+  },
+  {
+    "id": "SEBI_88de5282e1a2",
+    "date": "2026-01-03 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "LCC INFOTECH LIMITED",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "LCC INFOTECH LIMITED",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/jan-2026/lcc-infotech-limited_98837.html"
   },
   {
     "id": "NSE_106486401",
@@ -3410,6 +4697,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_29122025093820_Shree.pdf"
   },
   {
+    "id": "SEBI_1c16b406d9d3",
+    "date": "2025-12-29 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "AAA Technologies Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "AAA Technologies Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/aaa-technologies-limited_98845.html"
+  },
+  {
     "id": "NSE_106480073",
     "date": "2025-12-28 15:24:42",
     "source": "NSE",
@@ -3430,6 +4728,17 @@
     "category": "Public Announcement-Open Offer",
     "headline": "ICICI Securities ltd has submitted to  a copy of PUBLIC ANNOUNCEMENT FOR THE ATTENTION OF THE PUBLIC SHAREHOLDERS OF STYLAM INDUSTRIES LIMITED UNDER REGULATION 3(1) AND REGULATION 4 READ WITH REGULATIONS 13(1), 14 AND 15(1) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011 AND SUBSEQUENT AMENDMENTS THERETO.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_26122025185023_26122025183305_STYLAMIND.zip"
+  },
+  {
+    "id": "SEBI_68a336a896f2",
+    "date": "2025-12-26 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Stylam Industries Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Stylam Industries Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/stylam-industries-limited_98938.html"
   },
   {
     "id": "NSE_106476775",
@@ -3465,6 +4774,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_24122025102203_Shree.pdf"
   },
   {
+    "id": "SEBI_d29340a487c7",
+    "date": "2025-12-24 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Castrol India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Castrol India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/castrol-india-limited_98677.html"
+  },
+  {
     "id": "NSE_106474020",
     "date": "2025-12-22 17:22:38",
     "source": "NSE",
@@ -3487,6 +4807,17 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_22122025171656_22122025152729_SALSTEEL.zip"
   },
   {
+    "id": "SEBI_11d97e231feb",
+    "date": "2025-12-22 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Idream Film Infrastructure India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Idream Film Infrastructure India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/idream-film-infrastructure-india-limited_98670.html"
+  },
+  {
     "id": "NSE_106473143",
     "date": "2025-12-20 16:42:16",
     "source": "NSE",
@@ -3496,6 +4827,28 @@
     "category": "Corrigendum",
     "headline": "VLS Finance Limited has informed the Exchange regarding Corrigendum to the Letter of Offer dated 16.12.2025.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/VLSFINANCE_20122025164151_Corrigendum_LOF_20122025.pdf"
+  },
+  {
+    "id": "SEBI_e24a3d080da9",
+    "date": "2025-12-20 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "P H Capital Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "P H Capital Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/p-h-capital-limited_98733.html"
+  },
+  {
+    "id": "SEBI_a0e8af89317e",
+    "date": "2025-12-18 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Lykis Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Lykis Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/lykis-limited_98548.html"
   },
   {
     "id": "NSE_106470288",
@@ -3520,6 +4873,28 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_17122025124505_Public.zip"
   },
   {
+    "id": "SEBI_a2983e74ec7e",
+    "date": "2025-12-17 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Supreme Infrastructure India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Supreme Infrastructure India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/supreme-infrastructure-india-limited_98543.html"
+  },
+  {
+    "id": "SEBI_3c66acbfe8f3",
+    "date": "2025-12-17 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Banganga Paper Industries Limited  (Now Known as Asgard Alcobev Limited)",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Banganga Paper Industries Limited  (Now Known as Asgard Alcobev Limited)",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/banganga-paper-industries-limited-now-known-as-asgard-alcobev-limited-_98438.html"
+  },
+  {
     "id": "NSE_106468721",
     "date": "2025-12-15 22:36:41",
     "source": "NSE",
@@ -3540,6 +4915,39 @@
     "category": "Public Announcement-Open Offer",
     "headline": "IIFL Capital Services Ltd has submitted to  the Exchange a copy of PUBLIC ANNOUNCEMENT FOR THE ATTENTION OF THE PUBLICSHAREHOLDERS OF INDO BORAX AND CHEMICALS LIMITED UNDER REGULATION 3(1) AND REGULATION 4 READ WITH REGULATIONS 13(1), 14 AND 15(1) OF THE SECURITIES AND EXCHANGE BOARD OF INDIA (SUBSTANTIAL ACQUISITION OF SHARES AND TAKEOVERS) REGULATIONS, 2011, AS AMENDED",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_15122025191523_INDOBORAX1.zip"
+  },
+  {
+    "id": "SEBI_b7453ddfdc81",
+    "date": "2025-12-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Indo Borax and Chemicals Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Indo Borax and Chemicals Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/indo-borax-and-chemicals-limited_98476.html"
+  },
+  {
+    "id": "SEBI_dedc3700f5ba",
+    "date": "2025-12-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Net Pix Shorts Digital Media Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Net Pix Shorts Digital Media Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/net-pix-shorts-digital-media-limited_98414.html"
+  },
+  {
+    "id": "SEBI_6dad96208245",
+    "date": "2025-12-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Nirbhay Colours India Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Nirbhay Colours India Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2025/nirbhay-colours-india-limited_98360.html"
   },
   {
     "id": "NSE_106467281",
