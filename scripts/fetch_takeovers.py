@@ -61,6 +61,14 @@ EXCLUDE_KEYWORDS = [
     "trading window",
     "esop",
     "insider trading",
+    "cirp",
+    "insolvency",
+    "liquidation",
+    "e-voting",
+    "evoting",
+    "annual general meeting",
+    "extraordinary general meeting",
+    "extra-ordinary general meeting",
 ]
 
 BSE_HEADERS = {
@@ -365,7 +373,7 @@ def main():
         writer.writeheader()
         writer.writerows(all_items)
 
-    # Only send Telegram alerts on regular incremental runs, not historical backfills
+    # Skip Telegram alerts during historical backfills
     if days_back <= 7:
         for item in new_items:
             send_telegram_alert(item)
