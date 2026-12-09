@@ -1,3 +1,4 @@
+import argparse
 import csv
 import json
 import os
@@ -10,7 +11,6 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 JSON_FILE = os.path.join(DATA_DIR, "takeovers.json")
 CSV_FILE = os.path.join(DATA_DIR, "takeovers.csv")
 
-# Strict Open Offer signals
 INCLUDE_KEYWORDS = [
     "open offer",
     "detailed public statement",
@@ -32,7 +32,6 @@ INCLUDE_KEYWORDS = [
     "regulation 16(1)",
 ]
 
-# Reject Buybacks, Delistings, Rights Issues, Reg 29, Reg 31 Pledges, and routine disclosures
 EXCLUDE_KEYWORDS = [
     "buyback",
     "buy-back",
@@ -80,6 +79,19 @@ NSE_HEADERS = {
 }
 
 
+def get_days_back() -> int:
+    """Resolve backfill days from CLI --days flag or DAYS_BACK env variable."""
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--days", type=int, default=None, help="Past days to fetch")
+    args, _ = parser.parse_known_args()
+    if args.days is not None and args.days > 0:
+        return args.days
+    env_val = os.getenv("DAYS_BACK", "").strip()
+    if env_val.isdigit() and int(env_val) > 0:
+        return int(env_val)
+    return 3
+
+
 def is_open_offer(text: str) -> bool:
     """Return True only for genuine SEBI SAST Open Offer filings."""
     t = (text or "").lower()
@@ -106,11 +118,19 @@ def classify_stage(text: str) -> str:
     return "Open Offer"
 
 
-def fetch_bse_announcements(days_back: int = 3):
-    """Fetch recent Open Offer announcements from BSE using a warmed-up session."""
-    end_date = datetime.now()
-    start_date = end_date - timedelta(days=days_back)
+def iter_date_chunks(days_back: int, chunk_days: int):
+    """Yield (chunk_start, chunk_end) datetime pairs covering the last days_back days."""
+    end_dt = datetime.now()
+    earliest_dt = end_dt - timedelta(days=days_back)
+    cur_end = end_dt
+    while cur_end > earliest_dt:
+        cur_start = max(earliest_dt, cur_end - timedelta(days=chunk_days))
+        yield cur_start, cur_end
+        cur_end = cur_start - timedelta(days=1)
 
+
+def fetch_bse_announcements(days_back: int = 3):
+    """Fetch Open Offer announcements from BSE in 3-day chunks."""
     session = requests.Session()
     session.headers.update(BSE_HEADERS)
 
@@ -124,70 +144,78 @@ def fetch_bse_announcements(days_back: int = 3):
     seen_ids = set()
     matches = []
     total_scanned = 0
+    blocked = False
 
-    for page in range(1, 61):
-        params = {
-            "pageno": page,
-            "strCat": "-1",
-            "strPrevDate": start_date.strftime("%Y%m%d"),
-            "strScrip": "",
-            "strSearch": "P",
-            "strToDate": end_date.strftime("%Y%m%d"),
-            "strType": "C",
-            "subcategory": "-1",
-        }
-        try:
-            resp = session.get(url, params=params, timeout=20)
-            if resp.status_code != 200:
-                print(f"BSE HTTP {resp.status_code} on page {page}")
-                break
-            payload = resp.json()
-            rows = payload.get("Table") or []
-            if page == 1:
-                rowcnt = (payload.get("Table1") or [{}])[0].get("ROWCNT", "unknown")
-                print(f"BSE page 1 HTTP 200 | total available rows: {rowcnt}")
-            if not rows:
-                break
-        except Exception as e:
-            print(f"BSE fetch error on page {page}: {e}")
+    for chunk_start, chunk_end in iter_date_chunks(days_back, chunk_days=3):
+        if blocked:
             break
+        prev_str = chunk_start.strftime("%Y%m%d")
+        to_str = chunk_end.strftime("%Y%m%d")
 
-        total_scanned += len(rows)
-        for row in rows:
-            news_id = row.get("NEWSID")
-            if not news_id or news_id in seen_ids:
-                continue
-            seen_ids.add(news_id)
+        for page in range(1, 81):
+            params = {
+                "pageno": page,
+                "strCat": "-1",
+                "strPrevDate": prev_str,
+                "strScrip": "",
+                "strSearch": "P",
+                "strToDate": to_str,
+                "strType": "C",
+                "subcategory": "-1",
+            }
+            try:
+                resp = session.get(url, params=params, timeout=25)
+                if resp.status_code in (401, 403):
+                    print(f"BSE blocked with HTTP {resp.status_code} on {prev_str}-{to_str} page {page}")
+                    blocked = True
+                    break
+                if resp.status_code != 200:
+                    print(f"BSE HTTP {resp.status_code} on {prev_str}-{to_str} page {page}")
+                    break
+                payload = resp.json()
+                rows = payload.get("Table") or []
+                if not rows:
+                    break
+            except Exception as e:
+                print(f"BSE fetch error ({prev_str}-{to_str} p.{page}): {e}")
+                break
 
-            headline = (row.get("NEWSSUB") or "").strip()
-            more_text = (row.get("MORE") or "").strip()
-            category = (row.get("CATEGORYNAME") or "").strip()
-            combined = f"{headline} {more_text} {category}"
+            total_scanned += len(rows)
+            for row in rows:
+                news_id = row.get("NEWSID")
+                if not news_id or news_id in seen_ids:
+                    continue
+                seen_ids.add(news_id)
 
-            if is_open_offer(combined):
-                pdf_name = row.get("ATTACHMENTNAME") or ""
-                pdf_url = (
-                    f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{pdf_name}"
-                    if pdf_name
-                    else ""
-                )
-                matches.append({
-                    "id": f"BSE_{news_id}",
-                    "date": (row.get("NEWS_DT") or "")[:19].replace("T", " "),
-                    "source": "BSE",
-                    "symbol": str(row.get("SCRIP_CD", "")),
-                    "company": (row.get("SLONGNAME") or "").strip(),
-                    "stage": classify_stage(combined),
-                    "category": category,
-                    "headline": headline,
-                    "pdf_url": pdf_url,
-                })
+                headline = (row.get("NEWSSUB") or "").strip()
+                more_text = (row.get("MORE") or "").strip()
+                category = (row.get("CATEGORYNAME") or "").strip()
+                combined = f"{headline} {more_text} {category}"
 
-        if len(rows) < 50:
-            break
-        time.sleep(0.15)
+                if is_open_offer(combined):
+                    pdf_name = row.get("ATTACHMENTNAME") or ""
+                    pdf_url = (
+                        f"https://www.bseindia.com/xml-data/corpfiling/AttachLive/{pdf_name}"
+                        if pdf_name
+                        else ""
+                    )
+                    matches.append({
+                        "id": f"BSE_{news_id}",
+                        "date": (row.get("NEWS_DT") or "")[:19].replace("T", " "),
+                        "source": "BSE",
+                        "symbol": str(row.get("SCRIP_CD", "")),
+                        "company": (row.get("SLONGNAME") or "").strip(),
+                        "stage": classify_stage(combined),
+                        "category": category,
+                        "headline": headline,
+                        "pdf_url": pdf_url,
+                    })
 
-    print(f"BSE scan complete: scanned {total_scanned} rows, matched {len(matches)} open offers.")
+            if len(rows) < 50:
+                break
+            time.sleep(0.1)
+
+    print(f"BSE scan complete ({days_back}d): scanned {total_scanned} rows, matched {len(matches)} open offers.")
     return matches
 
 
@@ -200,55 +228,77 @@ def parse_nse_date(dt_str: str) -> str:
 
 
 def fetch_nse_announcements(days_back: int = 3):
-    """Fetch recent Open Offer announcements from NSE using a warmed-up session."""
-    end_date = datetime.now()
-    start_date = end_date - timedelta(days=days_back)
-
+    """Fetch Open Offer announcements from NSE in 15-day chunks."""
     session = requests.Session()
     session.headers.update(NSE_HEADERS)
 
-    matches = []
     try:
         session.get("https://www.nseindia.com", timeout=15)
         time.sleep(1.5)
+    except Exception as e:
+        print(f"NSE warm-up warning: {e}")
 
-        url = "https://www.nseindia.com/api/corporate-announcements"
+    url = "https://www.nseindia.com/api/corporate-announcements"
+    seen_ids = set()
+    matches = []
+    total_scanned = 0
+
+    for idx, (chunk_start, chunk_end) in enumerate(iter_date_chunks(days_back, chunk_days=15), start=1):
+        from_str = chunk_start.strftime("%d-%m-%Y")
+        to_str = chunk_end.strftime("%d-%m-%Y")
+
+        if idx > 1 and idx % 5 == 0:
+            try:
+                session.get("https://www.nseindia.com", timeout=15)
+                time.sleep(1.0)
+            except Exception:
+                pass
+
         params = {
             "index": "equities",
-            "from_date": start_date.strftime("%d-%m-%Y"),
-            "to_date": end_date.strftime("%d-%m-%Y"),
+            "from_date": from_str,
+            "to_date": to_str,
         }
-        resp = session.get(url, params=params, timeout=20)
-        if resp.status_code != 200:
-            print(f"NSE API returned HTTP {resp.status_code}")
-            return matches
+        try:
+            resp = session.get(url, params=params, timeout=30)
+            if resp.status_code != 200:
+                print(f"NSE HTTP {resp.status_code} on {from_str} to {to_str}")
+                time.sleep(1.5)
+                continue
 
-        rows = resp.json()
-        if not isinstance(rows, list):
-            return matches
+            rows = resp.json()
+            if not isinstance(rows, list):
+                continue
 
-        for row in rows:
-            desc = (row.get("desc") or "").strip()
-            att_text = (row.get("attchmntText") or "").strip()
-            combined = f"{desc} {att_text}"
+            total_scanned += len(rows)
+            for row in rows:
+                desc = (row.get("desc") or "").strip()
+                att_text = (row.get("attchmntText") or "").strip()
+                combined = f"{desc} {att_text}"
 
-            if is_open_offer(combined):
-                seq_id = row.get("seq_id") or f"{row.get('symbol')}_{row.get('an_dt')}"
-                matches.append({
-                    "id": f"NSE_{seq_id}",
-                    "date": parse_nse_date(row.get("an_dt", "")),
-                    "source": "NSE",
-                    "symbol": (row.get("symbol") or "").strip(),
-                    "company": (row.get("sm_name") or "").strip(),
-                    "stage": classify_stage(combined),
-                    "category": desc,
-                    "headline": att_text or desc,
-                    "pdf_url": (row.get("attchmntFile") or "").strip(),
-                })
-        print(f"NSE scan complete: scanned {len(rows)} rows, matched {len(matches)} open offers.")
-    except Exception as e:
-        print(f"NSE fetch error: {e}")
+                if is_open_offer(combined):
+                    seq_id = row.get("seq_id") or f"{row.get('symbol')}_{row.get('an_dt')}"
+                    item_id = f"NSE_{seq_id}"
+                    if item_id in seen_ids:
+                        continue
+                    seen_ids.add(item_id)
 
+                    matches.append({
+                        "id": item_id,
+                        "date": parse_nse_date(row.get("an_dt", "")),
+                        "source": "NSE",
+                        "symbol": (row.get("symbol") or "").strip(),
+                        "company": (row.get("sm_name") or "").strip(),
+                        "stage": classify_stage(combined),
+                        "category": desc,
+                        "headline": att_text or desc,
+                        "pdf_url": (row.get("attchmntFile") or "").strip(),
+                    })
+            time.sleep(0.5)
+        except Exception as e:
+            print(f"NSE fetch error ({from_str} to {to_str}): {e}")
+
+    print(f"NSE scan complete ({days_back}d): scanned {total_scanned} rows, matched {len(matches)} open offers.")
     return matches
 
 
@@ -277,6 +327,8 @@ def send_telegram_alert(item: dict):
 
 
 def main():
+    days_back = get_days_back()
+    print(f"Starting Open Offer scan for the last {days_back} days...")
     os.makedirs(DATA_DIR, exist_ok=True)
 
     existing = {}
@@ -293,8 +345,8 @@ def main():
         except Exception as e:
             print(f"Warning: could not parse existing JSON ({e}); starting fresh.")
 
-    bse_items = fetch_bse_announcements(days_back=3)
-    nse_items = fetch_nse_announcements(days_back=3)
+    bse_items = fetch_bse_announcements(days_back=days_back)
+    nse_items = fetch_nse_announcements(days_back=days_back)
 
     new_items = []
     for item in bse_items + nse_items:
@@ -313,8 +365,10 @@ def main():
         writer.writeheader()
         writer.writerows(all_items)
 
-    for item in new_items:
-        send_telegram_alert(item)
+    # Only send Telegram alerts on regular incremental runs, not historical backfills
+    if days_back <= 7:
+        for item in new_items:
+            send_telegram_alert(item)
 
     print(f"Added {len(new_items)} new open offer filings. Total stored: {len(all_items)}.")
 
