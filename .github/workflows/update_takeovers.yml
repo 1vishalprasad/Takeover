@@ -5,6 +5,12 @@ on:
     # Runs every 30 mins from 8:30 AM to 11:30 PM IST (Mon-Sat)
     - cron: "*/30 3-18 * * 1-6"
   workflow_dispatch:
+    inputs:
+      days_back:
+        description: "Number of past days to fetch (e.g. 30, 90, 180, 365)"
+        required: false
+        default: "3"
+        type: string
 
 permissions:
   contents: write
@@ -28,6 +34,7 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DAYS_BACK: ${{ inputs.days_back || '3' }}
         run: python scripts/fetch_takeovers.py
 
       - name: Commit and push updates
@@ -35,5 +42,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "Update takeover & open offer filings"
+          git diff --staged --quiet || git commit -m "Update open offer filings"
           git push
