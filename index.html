@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>India Takeovers &amp; Open Offers Tracker</title>
+  <title>India Open Offers Tracker</title>
   <style>
     :root {
       --bg: #0f172a;
@@ -18,6 +18,8 @@
       --dps: #f97316;
       --dlof: #a855f7;
       --lof: #10b981;
+      --idc: #eab308;
+      --post: #64748b;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -100,6 +102,7 @@
       border-radius: 999px;
       font-size: 0.75rem;
       font-weight: 600;
+      white-space: nowrap;
     }
     .badge-bse { background: rgba(245, 158, 11, 0.15); color: var(--bse); }
     .badge-nse { background: rgba(34, 197, 94, 0.15); color: var(--nse); }
@@ -108,6 +111,8 @@
     .badge-DPS { background: rgba(249, 115, 22, 0.18); color: var(--dps); }
     .badge-DLOF { background: rgba(168, 85, 247, 0.18); color: var(--dlof); }
     .badge-LOF { background: rgba(16, 185, 129, 0.18); color: var(--lof); }
+    .badge-IDC { background: rgba(234, 179, 8, 0.18); color: var(--idc); }
+    .badge-Post-Offer { background: rgba(148, 163, 184, 0.2); color: #cbd5e1; }
     .pdf-link {
       color: var(--accent);
       text-decoration: none;
@@ -122,8 +127,8 @@
   <div class="container">
     <header>
       <div>
-        <h1>India Takeovers &amp; Open Offers Tracker</h1>
-        <div class="subtitle">Automated BSE &amp; NSE Corporate Filing Feed (SAST / Open Offers / Delistings)</div>
+        <h1>India Open Offers Tracker</h1>
+        <div class="subtitle">Automated BSE &amp; NSE Corporate Filing Feed (SEBI SAST Open Offers Only)</div>
       </div>
       <div class="nav-links">
         <a href="METHODOLOGY.html">Methodology</a>
@@ -145,7 +150,7 @@
         <option value="DLOF">DLOF (Draft Letter of Offer)</option>
         <option value="LOF">LOF (Letter of Offer)</option>
         <option value="IDC">IDC Recommendation</option>
-        <option value="Delisting">Delisting Offer</option>
+        <option value="Post-Offer">Post-Offer Advertisement</option>
         <option value="Open Offer">General Open Offer</option>
       </select>
       <div class="stats" id="statsLabel">Loading...</div>
@@ -181,7 +186,7 @@
         renderTable();
       } catch (err) {
         document.getElementById("tableBody").innerHTML =
-          `<tr><td colspan="6" class="empty">No data loaded yet. Run <code>scripts/fetch_takeovers.py</code> or trigger the GitHub Action.</td></tr>`;
+          `<tr><td colspan="6" class="empty">No data loaded yet. Trigger the GitHub Action or run <code>scripts/fetch_takeovers.py</code>.</td></tr>`;
         document.getElementById("statsLabel").textContent = "0 filings";
       }
     }
@@ -205,7 +210,7 @@
 
       const tbody = document.getElementById("tableBody");
       if (!filtered.length) {
-        tbody.innerHTML = `<tr><td colspan="6" class="empty">No matching takeover or open offer filings found.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" class="empty">No matching open offer filings found.</td></tr>`;
         return;
       }
 
@@ -213,7 +218,7 @@
         <tr>
           <td style="white-space:nowrap;">${item.date || ""}</td>
           <td><span class="badge badge-${(item.source || "").toLowerCase()}">${item.source || ""}</span></td>
-          <td><span class="badge badge-stage badge-${item.stage || ""}">${item.stage || "Other"}</span></td>
+          <td><span class="badge badge-stage badge-${item.stage || ""}">${item.stage || "Open Offer"}</span></td>
           <td><strong>${item.company || ""}</strong><br><span style="color:var(--muted);font-size:0.82rem;">${item.symbol || ""}</span></td>
           <td>${item.headline || ""}</td>
           <td>${item.pdf_url ? `<a class="pdf-link" href="${item.pdf_url}" target="_blank" rel="noopener">PDF ↗</a>` : "—"}</td>
