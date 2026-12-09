@@ -181,17 +181,13 @@ def send_telegram_alert(item: dict):
     if not token or not chat_id:
         return
 
-    msg = (
-        f"🚨 *New Takeover / Open Offer ({item['source']} | {item['stage']})*
-"
-        f"*Company:* {item['company']} ({item['symbol']})
-"
-        f"*Date:* {item['date']}
-"
-        f"*Headline:* {item['headline']}
-"
-        f"[View PDF]({item['pdf_url']})"
-    )
+msg = "\n".join([
+        f"🚨 *New Takeover / Open Offer ({item['source']} | {item['stage']})*",
+        f"*Company:* {item['company']} ({item['symbol']})",
+        f"*Date:* {item['date']}",
+        f"*Headline:* {item['headline']}",
+        f"[View PDF]({item['pdf_url']})",
+    ])
     try:
         requests.post(
             f"https://api.telegram.org/bot{token}/sendMessage",
