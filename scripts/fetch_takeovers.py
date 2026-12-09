@@ -1,10 +1,17 @@
 import argparse
 import csv
+import hashlib
 import json
 import os
 import time
 from datetime import datetime, timedelta
+from bs4 import BeautifulSoup
 import requests
+
+try:
+    from curl_cffi import requests as cffi_requests
+except ImportError:
+    cffi_requests = None
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -86,6 +93,13 @@ NSE_HEADERS = {
     "Referer": "https://www.nseindia.com/companies-listing/corporate-filings-announcements",
 }
 
+SEBI_HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+    "Referer": "https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=3&ssid=20&smid=0",
+    "Origin": "https://www.sebi.gov.in",
+    "X-Requested-With": "XMLHttpRequest",
+}
+
 
 def get_days_back() -> int:
     """Resolve backfill days from CLI --days flag or DAYS_BACK env variable."""
@@ -111,17 +125,17 @@ def is_open_offer(text: str) -> bool:
 def classify_stage(text: str) -> str:
     """Classify the filing into a standard SEBI SAST open-offer stage."""
     t = (text or "").lower()
-    if "draft letter of offer" in t or "dlof" in t:
+    if "draft letter of offer" in t or "draft-letter-of-offer" in t or "dlof" in t:
         return "DLOF"
-    if "letter of offer" in t or "lof" in t:
+    if "letter of offer" in t or "letter-of-offer" in t or "lof" in t:
         return "LOF"
-    if "detailed public statement" in t or "dps" in t:
+    if "detailed public statement" in t or "detailed-public-statement" in t or "dps" in t:
         return "DPS"
     if "post offer advertisement" in t or "post-offer advertisement" in t or "18(12)" in t:
         return "Post-Offer"
     if "independent directors" in t or "reasoned recommendation" in t or "26(6)" in t or "26(7)" in t:
         return "IDC"
-    if "public announcement" in t:
+    if "public announcement" in t or "public-announcement" in t:
         return "PA"
     return "Open Offer"
 
@@ -138,8 +152,11 @@ def iter_date_chunks(days_back: int, chunk_days: int):
 
 
 def fetch_bse_announcements(days_back: int = 3):
-    """Fetch Open Offer announcements from BSE in 3-day chunks."""
-    session = requests.Session()
+    """Fetch Open Offer announcements from BSE using Chrome TLS impersonation."""
+    if cffi_requests is not None:
+        session = cffi_requests.Session(impersonate="chrome")
+    else:
+        session = requests.Session()
     session.headers.update(BSE_HEADERS)
 
     try:
@@ -310,6 +327,105 @@ def fetch_nse_announcements(days_back: int = 3):
     return matches
 
 
+def fetch_sebi_takeovers(days_back: int = 3):
+    """Fetch official SEBI Takeovers (Open Offer) filings — covers both BSE-only and NSE companies."""
+    cutoff_dt = datetime.now() - timedelta(days=days_back)
+    api_url = "https://www.sebi.gov.in/sebiweb/ajax/home/getnewslistinfo.jsp"
+
+    session = requests.Session()
+    session.headers.update(SEBI_HEADERS)
+
+    seen_urls = set()
+    matches = []
+    max_pages = max(3, min(40, (days_back // 10) + 3))
+
+    for page in range(0, max_pages):
+        payload = {
+            "nextValue": "1",
+            "next": "n",
+            "search": "",
+            "fromDate": "",
+            "toDate": "",
+            "fromYear": "",
+            "toYear": "",
+            "deptId": "",
+            "sid": "3",
+            "ssid": "20",
+            "smid": "0",
+            "ssidhidden": "20",
+            "intmid": "-1",
+            "sText": "Filings",
+            "ssText": "Takeovers",
+            "smText": "",
+            "doDirect": str(page),
+        }
+        try:
+            resp = session.post(api_url, data=payload, timeout=25)
+            if resp.status_code != 200:
+                print(f"SEBI HTTP {resp.status_code} on page {page}")
+                break
+            soup = BeautifulSoup(resp.text, "html.parser")
+            rows = soup.select("tr")
+        except Exception as e:
+            print(f"SEBI fetch error on page {page}: {e}")
+            break
+
+        page_rows = 0
+        reached_cutoff = False
+
+        for tr in rows:
+            tds = tr.find_all("td")
+            if len(tds) < 2:
+                continue
+            link_tag = tr.find("a", href=True)
+            if not link_tag:
+                continue
+
+            date_raw = tds[0].get_text(strip=True)
+            title = link_tag.get_text(" ", strip=True)
+            href = link_tag["href"].strip()
+            if href.startswith("/"):
+                href = "https://www.sebi.gov.in" + href
+
+            try:
+                dt_obj = datetime.strptime(date_raw, "%b %d, %Y")
+                iso_date = dt_obj.strftime("%Y-%m-%d 00:00:00")
+            except Exception:
+                dt_obj = None
+                iso_date = date_raw
+
+            page_rows += 1
+            if dt_obj and dt_obj < cutoff_dt:
+                reached_cutoff = True
+                continue
+
+            if href in seen_urls:
+                continue
+            seen_urls.add(href)
+
+            url_hash = hashlib.md5(href.encode("utf-8")).hexdigest()[:12]
+            company = title.split(" - ")[0].split(" – ")[0].strip()
+
+            matches.append({
+                "id": f"SEBI_{url_hash}",
+                "date": iso_date,
+                "source": "SEBI",
+                "symbol": "SEBI-SAST",
+                "company": company,
+                "stage": classify_stage(f"{title} {href}"),
+                "category": "SEBI Takeovers",
+                "headline": title,
+                "pdf_url": href,
+            })
+
+        if page_rows == 0 or reached_cutoff:
+            break
+        time.sleep(0.4)
+
+    print(f"SEBI scan complete ({days_back}d): matched {len(matches)} official takeover filings.")
+    return matches
+
+
 def send_telegram_alert(item: dict):
     """Optional: sends a Telegram alert if secrets are configured."""
     token = os.getenv("TELEGRAM_BOT_TOKEN")
@@ -322,7 +438,7 @@ def send_telegram_alert(item: dict):
         f"*Company:* {item['company']} ({item['symbol']})",
         f"*Date:* {item['date']}",
         f"*Headline:* {item['headline']}",
-        f"[View PDF]({item['pdf_url']})",
+        f"[View Filing]({item['pdf_url']})",
     ])
     try:
         requests.post(
@@ -346,6 +462,9 @@ def main():
                 data = json.load(f)
                 if isinstance(data, list):
                     for item in data:
+                        if item.get("source") == "SEBI":
+                            existing[item["id"]] = item
+                            continue
                         combined = f"{item.get('category', '')} {item.get('headline', '')}"
                         if is_open_offer(combined):
                             item["stage"] = classify_stage(combined)
@@ -355,9 +474,10 @@ def main():
 
     bse_items = fetch_bse_announcements(days_back=days_back)
     nse_items = fetch_nse_announcements(days_back=days_back)
+    sebi_items = fetch_sebi_takeovers(days_back=days_back)
 
     new_items = []
-    for item in bse_items + nse_items:
+    for item in bse_items + nse_items + sebi_items:
         if item["id"] not in existing:
             existing[item["id"]] = item
             new_items.append(item)
@@ -373,7 +493,6 @@ def main():
         writer.writeheader()
         writer.writerows(all_items)
 
-    # Skip Telegram alerts during historical backfills
     if days_back <= 7:
         for item in new_items:
             send_telegram_alert(item)
