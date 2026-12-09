@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Methodology — India Takeovers &amp; Open Offers Tracker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+      line-height: 1.65;
+      padding: 32px 24px;
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    h1, h2 { margin-top: 24px; margin-bottom: 10px; }
+    p, li { color: #cbd5e1; }
+    code { background: #1e293b; padding: 2px 6px; border-radius: 4px; color: #38bdf8; }
+    .card {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+  </style>
+</head>
+<body>
+  <p><a href="index.html">← Back to Dashboard</a></p>
+  <h1>Methodology &amp; Data Architecture</h1>
+
+  <div class="card">
+    <h2>1. Data Sources</h2>
+    <ul>
+      <li><strong>BSE Corporate Announcements API:</strong> Polled every 30 minutes for Day-0 detection of Public Announcements (PA), Detailed Public Statements (DPS), Draft Letters of Offer (DLOF), Letters of Offer (LOF), and IDC recommendations.</li>
+      <li><strong>NSE Corporate Announcements API:</strong> Polled using a warmed-up HTTP session to capture NSE-listed takeover and open-offer filings.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>2. Stage Classification (SEBI SAST Regulations, 2011)</h2>
+    <ul>
+      <li><strong>PA:</strong> Public Announcement — filed on Day 0 upon signing an SPA or triggering a mandatory open offer.</li>
+      <li><strong>DPS:</strong> Detailed Public Statement — filed within 5 working days of PA with escrow funding details.</li>
+      <li><strong>DLOF:</strong> Draft Letter of Offer — filed within 5 working days of DPS for SEBI review.</li>
+      <li><strong>LOF:</strong> Final Letter of Offer — confirms the Identified Date and 10-working-day tendering window.</li>
+      <li><strong>IDC:</strong> Committee of Independent Directors recommendation on offer fairness.</li>
+      <li><strong>Delisting:</strong> Voluntary or compulsory delisting offer announcements.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>3. Execution &amp; Deduplication</h2>
+    <p>Each filing is keyed by <code>BSE_&lt;NEWSID&gt;</code> or <code>NSE_&lt;seq_id&gt;</code> so re-runs never create duplicates. All records are stored chronologically (newest first) in <code>data/takeovers.json</code> and <code>data/takeovers.csv</code>.</p>
+  </div>
+</body>
+</html>
