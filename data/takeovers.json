@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_f734fbf1-1cec-418f-bca5-4c381fd96619",
+    "date": "2026-12-09 18:02:10",
+    "source": "BSE",
+    "symbol": "500183",
+    "company": "HFCL Ltd",
+    "stage": "IDC",
+    "category": "Others",
+    "headline": "HFCL Ltd - 500183 - Board Meeting Outcome for Scheme Of Arrangement Between HFCL Limited And HFCL Connectivity Systems Limited, A Wholly Owned Subsidiary Of The Company And Their Respective Shareholders Under Sections 230 To 232 And Other Applicable Provisions Of The Companies Act, 2013",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b1fed2c6-4c0f-4278-82b2-931ee4c7bd5a.pdf"
+  },
+  {
     "id": "NSE_106882611",
     "date": "2026-12-09 17:59:48",
     "source": "NSE",
@@ -9,6 +20,28 @@
     "category": "Updates",
     "headline": "Navigant Corporate Advisors Ltd has submitted to  the Exchange a copy of post offer Advertisement in terms of Regulation 18(12) of SEBI (SAST ) Regulations), 2011, of the company.",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_09122026155212_GTECJAINX.zip"
+  },
+  {
+    "id": "BSE_38e0636f-1435-4557-87a2-4240853f0962",
+    "date": "2026-12-09 13:23:27",
+    "source": "BSE",
+    "symbol": "530173",
+    "company": "Oscar Global Ltd",
+    "stage": "IDC",
+    "category": "Company Update",
+    "headline": "Oscar Global Ltd - 530173 - Recommendations of the Committee of Independent Directors (''IDC'')",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/38E0636F-1435-4557-87A2-4240853F0962-132321.pdf"
+  },
+  {
+    "id": "BSE_cb469878-9ca4-481d-ad6c-f59062c7e71d",
+    "date": "2026-12-09 12:29:53",
+    "source": "BSE",
+    "symbol": "543982",
+    "company": "Quest Flow Controls Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "Quest Flow Controls Ltd - 543982 - Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/CB469878-9CA4-481D-AD6C-F59062C7E71D-122943.pdf"
   },
   {
     "id": "NSE_106882406",
@@ -22,6 +55,50 @@
     "pdf_url": "https://nsearchives.nseindia.in/corporate/TBZ_09122026120138_20261209_Recommendations_of_IDC_NP.pdf"
   },
   {
+    "id": "BSE_f752370f-e823-44a7-91a9-6f2d91a5777a",
+    "date": "2026-12-09 11:57:29",
+    "source": "BSE",
+    "symbol": "534369",
+    "company": "Tribhovandas Bhimji Zaveri Ltd",
+    "stage": "IDC",
+    "category": "Company Update",
+    "headline": "Tribhovandas Bhimji Zaveri Ltd - 534369 - Announcement under Regulation 30 (LODR)-Newspaper Publication",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/a618a24d-68ea-4ba7-9da4-01e680c78d2a.pdf"
+  },
+  {
+    "id": "BSE_d8eb971f-0cc7-4130-bac7-d57f8e656fa1",
+    "date": "2026-12-09 08:21:07",
+    "source": "BSE",
+    "symbol": "541444",
+    "company": "Palm Jewels Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Palm Jewels Ltd - 541444 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/D8EB971F-0CC7-4130-BAC7-D57F8E656FA1-082048.pdf"
+  },
+  {
+    "id": "BSE_3094decb-db98-412c-a338-03c24475ce7e",
+    "date": "2026-12-08 17:44:19",
+    "source": "BSE",
+    "symbol": "533758",
+    "company": "APL Apollo Tubes Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "APL Apollo Tubes Ltd - 533758 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3094DECB-DB98-412C-A338-03C24475CE7E-174410.pdf"
+  },
+  {
+    "id": "BSE_28adae75-0ff1-4f65-bbfc-89da2c88570b",
+    "date": "2026-12-08 13:29:05",
+    "source": "BSE",
+    "symbol": "533758",
+    "company": "APL Apollo Tubes Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "APL Apollo Tubes Ltd - 533758 - Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/28ADAE75-0FF1-4F65-BBFC-89DA2C88570B-132856.pdf"
+  },
+  {
     "id": "NSE_106881340",
     "date": "2026-12-08 13:19:30",
     "source": "NSE",
@@ -31,6 +108,83 @@
     "category": "Public Announcement-Open Offer",
     "headline": "Kotak Mahindra Capital Company Limited has Submitted to the Exchange a copy of detailed public statement in terms of Regulation 3(1) and Regulation 4 read with Regulation 13(4), Regulation 14(3), Regulation 15(2) and other applicable Regulations of the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, as amended, to the public shareholders of the APL Apollo Tubes Limited (Target Company).",
     "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_08122026131336_APL.zip"
+  },
+  {
+    "id": "BSE_cb39fc97-51da-4367-bef1-3a6d649b6ab3",
+    "date": "2026-12-07 20:17:05",
+    "source": "BSE",
+    "symbol": "542728",
+    "company": "SK International Export Ltd",
+    "stage": "Open Offer",
+    "category": "Others",
+    "headline": "SK International Export Ltd - 542728 - Disclosure under Regulation 30A of LODR",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3809bb7a-ef63-4fe6-92f6-f9eea868f784.pdf"
+  },
+  {
+    "id": "BSE_0efd406a-233f-4172-8b88-b00e1e966ce1",
+    "date": "2026-12-07 20:13:55",
+    "source": "BSE",
+    "symbol": "542728",
+    "company": "SK International Export Ltd",
+    "stage": "Open Offer",
+    "category": "Company Update",
+    "headline": "SK International Export Ltd - 542728 - Announcement under Regulation 30 (LODR)-Open Offer - Updates",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6106070a-1e44-4b59-acde-78c3cb38570e.pdf"
+  },
+  {
+    "id": "BSE_9bdb8a72-c59f-4d42-bc3a-52d253a54f0c",
+    "date": "2026-12-07 20:10:23",
+    "source": "BSE",
+    "symbol": "505840",
+    "company": "Jaipan Industries Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Jaipan Industries Ltd - 505840 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9BDB8A72-C59F-4D42-BC3A-52D253A54F0C-201017.pdf"
+  },
+  {
+    "id": "BSE_815b10e5-dfad-48df-aa4e-bceb8f18c94a",
+    "date": "2026-12-07 19:35:58",
+    "source": "BSE",
+    "symbol": "542728",
+    "company": "SK International Export Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "SK International Export Ltd - 542728 - Open Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/815B10E5-DFAD-48DF-AA4E-BCEB8F18C94A-193551.pdf"
+  },
+  {
+    "id": "BSE_91bdcc09-a1f7-46fb-8a15-6d86503890a0",
+    "date": "2026-12-07 16:33:05",
+    "source": "BSE",
+    "symbol": "526331",
+    "company": "Advance Multitech Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "Advance Multitech Ltd - 526331 - Public Announcement - Open Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/91BDCC09-A1F7-46FB-8A15-6D86503890A0-163256.pdf"
+  },
+  {
+    "id": "BSE_d49c2a30-b088-4662-a05e-39f4d27b0566",
+    "date": "2026-12-07 13:22:10",
+    "source": "BSE",
+    "symbol": "511355",
+    "company": "India Cements Capital Ltd",
+    "stage": "Post-Offer",
+    "category": "Company Update",
+    "headline": "India Cements Capital Ltd - 511355 - Post Offer Advertisement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/D49C2A30-B088-4662-A05E-39F4D27B0566-132152.pdf"
+  },
+  {
+    "id": "BSE_5b6afb14-bd90-43cb-853e-1cba59e565fa",
+    "date": "2026-12-07 11:48:35",
+    "source": "BSE",
+    "symbol": "516108",
+    "company": "South India Paper Mills Ltd",
+    "stage": "Open Offer",
+    "category": "Company Update",
+    "headline": "South India Paper Mills Ltd - 516108 - Intimation Under Reg 30",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/73f5e127-5f31-463f-9558-7de198767cb5.pdf"
   },
   {
     "id": "SEBI_2d97dd80c25c",
