@@ -18,16 +18,10 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 JSON_FILE = os.path.join(DATA_DIR, "takeovers.json")
 CSV_FILE = os.path.join(DATA_DIR, "takeovers.csv")
 
-INCLUDE_KEYWORDS = [
+# 1. Unambiguous Open Offer signals (unique to SEBI SAST Open Offers)
+STRONG_OPEN_OFFER_KEYWORDS = [
     "open offer",
     "detailed public statement",
-    "draft letter of offer",
-    "letter of offer",
-    "public announcement",
-    "post offer advertisement",
-    "post-offer advertisement",
-    "pre-offer advertisement",
-    "pre offer advertisement",
     "committee of independent directors",
     "reasoned recommendation",
     "regulation 18(12)",
@@ -35,10 +29,48 @@ INCLUDE_KEYWORDS = [
     "regulation 26(6)",
     "regulation 26(7)",
     "regulation 14(1)",
+    "regulation 14(3)",
     "regulation 15(1)",
+    "regulation 15(2)",
     "regulation 16(1)",
+    "regulation 13(4)",
 ]
 
+# 2. Ambiguous phrases also used by Buybacks & Rights Issues
+AMBIGUOUS_OFFER_KEYWORDS = [
+    "draft letter of offer",
+    "letter of offer",
+    "public announcement",
+    "post offer advertisement",
+    "post-offer advertisement",
+    "pre-offer advertisement",
+    "pre offer advertisement",
+    "corrigendum",
+    "offer opening",
+    "offer closing",
+]
+
+# 3. Context signals required when only an ambiguous phrase matches
+SAST_CONTEXT_KEYWORDS = [
+    "open offer",
+    "sast",
+    "substantial acquisition",
+    "takeover",
+    "acquirer",
+    "target company",
+    "persons acting in concert",
+    "manager to the offer",
+    "regulation 3(1)",
+    "regulation 4",
+    "regulation 13",
+    "regulation 14",
+    "regulation 15",
+    "regulation 16",
+    "regulation 18",
+    "regulation 26",
+]
+
+# 4. Hard exclusions (Buybacks, Delistings, Rights Issues, Reg 29/31, routine noise)
 EXCLUDE_KEYWORDS = [
     "buyback",
     "buy-back",
@@ -46,7 +78,10 @@ EXCLUDE_KEYWORDS = [
     "delisting",
     "rights issue",
     "right issue",
+    "rights basis",
     "rights entitlement",
+    "partly paid",
+    "forfeiture",
     "regulation 29",
     "reg. 29",
     "reg 29",
@@ -76,6 +111,8 @@ EXCLUDE_KEYWORDS = [
     "annual general meeting",
     "extraordinary general meeting",
     "extra-ordinary general meeting",
+    "tender offer",
+    "extinguishment of",
 ]
 
 BSE_HEADERS = {
@@ -119,7 +156,11 @@ def is_open_offer(text: str) -> bool:
     t = (text or "").lower()
     if any(ex in t for ex in EXCLUDE_KEYWORDS):
         return False
-    return any(inc in t for inc in INCLUDE_KEYWORDS)
+    if any(kw in t for kw in STRONG_OPEN_OFFER_KEYWORDS):
+        return True
+    if any(kw in t for kw in AMBIGUOUS_OFFER_KEYWORDS):
+        return any(ctx in t for ctx in SAST_CONTEXT_KEYWORDS)
+    return False
 
 
 def classify_stage(text: str) -> str:
@@ -452,7 +493,7 @@ def send_telegram_alert(item: dict):
 
 def main():
     days_back = get_days_back()
-    print(f"Starting Open Offer scan for the last {days_back} days...")
+    print(f"Starting strict Open Offer scan for the last {days_back} days...")
     os.makedirs(DATA_DIR, exist_ok=True)
 
     existing = {}
