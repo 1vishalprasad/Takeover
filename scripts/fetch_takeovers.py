@@ -116,11 +116,15 @@ EXCLUDE_KEYWORDS = [
 ]
 
 BSE_HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Accept-Language": "en-US,en;q=0.9",
-    "Referer": "https://www.bseindia.com/corporates/ann.html",
-    "Origin": "https://www.bseindia.com",
+    "accept": "*/*",
+    "accept-language": "en-US,en;q=0.9",
+    "dnt": "1",
+    "origin": "https://www.bseindia.com",
+    "priority": "u=1, i",
+    "referer": "https://www.bseindia.com/",
+    "sec-fetch-dest": "empty",
+    "sec-fetch-mode": "cors",
+    "sec-fetch-site": "same-site",
 }
 
 NSE_HEADERS = {
@@ -186,25 +190,19 @@ def iter_date_chunks(days_back: int, chunk_days: int):
     end_dt = datetime.now()
     earliest_dt = end_dt - timedelta(days=days_back)
     cur_end = end_dt
-    while cur_end > earliest_dt:
+    while cur_end >= earliest_dt:
         cur_start = max(earliest_dt, cur_end - timedelta(days=chunk_days))
         yield cur_start, cur_end
         cur_end = cur_start - timedelta(days=1)
 
 
 def fetch_bse_announcements(days_back: int = 3):
-    """Fetch Open Offer announcements from BSE using Chrome TLS impersonation."""
+    """Fetch Open Offer announcements from BSE day-by-day using Chrome TLS impersonation."""
     if cffi_requests is not None:
         session = cffi_requests.Session(impersonate="chrome")
     else:
         session = requests.Session()
-    session.headers.update(BSE_HEADERS)
-
-    try:
-        session.get("https://www.bseindia.com/corporates/ann.html", timeout=15)
-        time.sleep(1.0)
-    except Exception as e:
-        print(f"BSE warm-up warning: {e}")
+        session.headers["User-Agent"] = NSE_HEADERS["User-Agent"]
 
     url = "https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w"
     seen_ids = set()
@@ -212,7 +210,8 @@ def fetch_bse_announcements(days_back: int = 3):
     total_scanned = 0
     blocked = False
 
-    for chunk_start, chunk_end in iter_date_chunks(days_back, chunk_days=3):
+    # BSE requires single-day queries (strPrevDate == strToDate)
+    for chunk_start, chunk_end in iter_date_chunks(days_back, chunk_days=0):
         if blocked:
             break
         prev_str = chunk_start.strftime("%Y%m%d")
@@ -230,20 +229,20 @@ def fetch_bse_announcements(days_back: int = 3):
                 "subcategory": "-1",
             }
             try:
-                resp = session.get(url, params=params, timeout=25)
+                resp = session.get(url, params=params, headers=BSE_HEADERS, timeout=25)
                 if resp.status_code in (401, 403):
-                    print(f"BSE blocked with HTTP {resp.status_code} on {prev_str}-{to_str} page {page}")
+                    print(f"BSE blocked with HTTP {resp.status_code} on {prev_str} page {page}")
                     blocked = True
                     break
                 if resp.status_code != 200:
-                    print(f"BSE HTTP {resp.status_code} on {prev_str}-{to_str} page {page}")
+                    print(f"BSE HTTP {resp.status_code} on {prev_str} page {page}")
                     break
                 payload = resp.json()
                 rows = payload.get("Table") or []
                 if not rows:
                     break
             except Exception as e:
-                print(f"BSE fetch error ({prev_str}-{to_str} p.{page}): {e}")
+                print(f"BSE fetch error ({prev_str} p.{page}): {e}")
                 break
 
             total_scanned += len(rows)
@@ -253,10 +252,11 @@ def fetch_bse_announcements(days_back: int = 3):
                     continue
                 seen_ids.add(news_id)
 
-                headline = (row.get("NEWSSUB") or "").strip()
+                newssub = (row.get("NEWSSUB") or "").strip()
+                headline_txt = (row.get("HEADLINE") or "").strip()
                 more_text = (row.get("MORE") or "").strip()
                 category = (row.get("CATEGORYNAME") or "").strip()
-                combined = f"{headline} {more_text} {category}"
+                combined = f"{newssub} {headline_txt} {more_text} {category}"
 
                 if is_open_offer(combined):
                     pdf_name = row.get("ATTACHMENTNAME") or ""
@@ -273,7 +273,7 @@ def fetch_bse_announcements(days_back: int = 3):
                         "company": (row.get("SLONGNAME") or "").strip(),
                         "stage": classify_stage(combined),
                         "category": category,
-                        "headline": headline,
+                        "headline": newssub or headline_txt,
                         "pdf_url": pdf_url,
                     })
 
