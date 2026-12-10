@@ -1,11 +1,33 @@
 [
   {
+    "id": "BSE_fe93bd27-f16a-42c1-8305-186c1c765f93",
+    "date": "2026-12-10 17:32:52",
+    "source": "BSE",
+    "symbol": "514028",
+    "company": "Rajkamal Synthetics Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Rajkamal Synthetics Ltd - 514028 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/FE93BD27-F16A-42C1-8305-186C1C765F93-173235.pdf"
+  },
+  {
+    "id": "NSE_106883824",
+    "date": "2026-12-10 16:41:29",
+    "source": "NSE",
+    "symbol": "TBZ",
+    "company": "Tribhovandas Bhimji Zaveri Limited",
+    "stage": "DPS",
+    "category": "Updates",
+    "headline": "Axis Capital Ltd has submitted to the Exchange a copy of Pre-offer Advertisement in accordance with Regulation 18(7)of the SEBI (SAST) Regulations, 2011, and subsequent amendments thereto, and corrigendum to the detailed public statement with respect to the open offer, for the attention of the public shareholders of the company.",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/team_bbodade_10122026162303_TBZ.zip"
+  },
+  {
     "id": "BSE_26e65205-cf6d-41ea-bedc-391caf0ebd10",
     "date": "2026-12-10 15:51:00",
     "source": "BSE",
     "symbol": "534369",
     "company": "Tribhovandas Bhimji Zaveri Ltd",
-    "stage": "DPS",
+    "stage": "Open Offer",
     "category": "Company Update",
     "headline": "Tribhovandas Bhimji Zaveri Ltd - 534369 - Updates on Open Offer",
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/26E65205-CF6D-41EA-BEDC-391CAF0EBD10-154937.pdf"
