@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_d5f9dee3-2139-441c-8655-c6b9e22f9c2a",
+    "date": "2026-12-11 20:08:23",
+    "source": "BSE",
+    "symbol": "543444",
+    "company": "Fabino Enterprises Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "Fabino Enterprises Ltd - 543444 - Public Announcement - Open Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/D5F9DEE3-2139-441C-8655-C6B9E22F9C2A-200817.pdf"
+  },
+  {
     "id": "BSE_3f1db38b-3bb8-49e5-b792-992447a6dfd7",
     "date": "2026-12-11 19:20:08",
     "source": "BSE",
