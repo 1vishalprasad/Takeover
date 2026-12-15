@@ -44,6 +44,17 @@
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/266CAC43-96C1-4121-8A7E-B1C13A8CDED0-083729.pdf"
   },
   {
+    "id": "SEBI_0bcdc6e4fe15",
+    "date": "2026-12-15 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Fabino Enterprises Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Fabino Enterprises Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/fabino-enterprises-limited_106283.html"
+  },
+  {
     "id": "BSE_363a6c13-36e0-4c82-ae67-4999784a2c77",
     "date": "2026-12-14 14:31:54",
     "source": "BSE",
