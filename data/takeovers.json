@@ -1,5 +1,27 @@
 [
   {
+    "id": "BSE_ee2ca0ab-ce72-4123-8b2a-7e0422a6d3a8",
+    "date": "2026-12-15 11:50:52",
+    "source": "BSE",
+    "symbol": "543282",
+    "company": "Niks Technology Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "Niks Technology Ltd - 543282 - Pre-Offer Advertisement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/EE2CA0AB-CE72-4123-8B2A-7E0422A6D3A8-115038.pdf"
+  },
+  {
+    "id": "NSE_106887154",
+    "date": "2026-12-15 11:43:07",
+    "source": "NSE",
+    "symbol": "YATRA",
+    "company": "Yatra Online Limited",
+    "stage": "PA",
+    "category": "Public Announcement-Open Offer",
+    "headline": "Motilal Oswal Investment Advisors Limited (Manager to the Offer) has submitted to the Exchange a copy of Public Announcement under Regulation 3(1) and Regulation 4 read with Regulations 13(1), 14 and 15(1) of the Securities And Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011, and Subsequent Amendments thereto for the attention of the Public Shareholders of Yatra Online Limited (Target Company).",
+    "pdf_url": "https://nsearchives.nseindia.in/corporate/team_sandeshc_15122026113504_Yatra.pdf"
+  },
+  {
     "id": "BSE_c3e6cc9b-c48e-498f-a188-70e32db6c4f7",
     "date": "2026-12-15 08:40:19",
     "source": "BSE",
