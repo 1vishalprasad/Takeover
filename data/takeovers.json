@@ -110,6 +110,17 @@
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/FC095157-6830-4E7A-BD70-5AF72F620233-115203.pdf"
   },
   {
+    "id": "SEBI_cd251c367aca",
+    "date": "2026-12-14 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Yatra Online Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Yatra Online Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/yatra-online-limited_106300.html"
+  },
+  {
     "id": "BSE_8c374844-2589-46ee-a1df-b62f3c758620",
     "date": "2026-12-12 16:29:44",
     "source": "BSE",
