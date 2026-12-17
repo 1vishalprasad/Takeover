@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_9b6f6adf-c0b0-4d5d-bc7d-240f630d0f11",
+    "date": "2026-12-17 18:05:34",
+    "source": "BSE",
+    "symbol": "531661",
+    "company": "Hittco Tools Ltd",
+    "stage": "IDC",
+    "category": "Company Update",
+    "headline": "Hittco Tools Ltd - 531661 - Outcome Of Meeting Of Committee Of Independent Directors For Open Offer Of Hittco Tools Limited (BSE Code: 531661)",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/25d981c1-a3a6-4f12-bcb8-0b2ef659a30a.pdf"
+  },
+  {
     "id": "BSE_45bbc5fc-7d9b-4155-9347-e9535db1df00",
     "date": "2026-12-17 15:37:23",
     "source": "BSE",
@@ -42,6 +53,17 @@
     "category": "Company Update",
     "headline": "Auto Pins (India) Ltd - 531994 - Open Offer",
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/704C3E53-9FE3-4BC4-92BA-50FF030282DC-081654.pdf"
+  },
+  {
+    "id": "SEBI_cfe66ab2358c",
+    "date": "2026-12-17 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Auto Pins (India) Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Auto Pins (India) Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/auto-pins-india-limited_106344.html"
   },
   {
     "id": "NSE_106888446",
