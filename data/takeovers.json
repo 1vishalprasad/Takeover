@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_81cef42c-2af0-43e4-9110-f1ab41bb5a53",
+    "date": "2026-12-18 20:15:28",
+    "source": "BSE",
+    "symbol": "543444",
+    "company": "Fabino Enterprises Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "Fabino Enterprises Ltd - 543444 - Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/81CEF42C-2AF0-43E4-9110-F1AB41BB5A53-201523.pdf"
+  },
+  {
     "id": "BSE_5bf6f778-c40c-42de-901d-22d6b9232a37",
     "date": "2026-12-18 19:01:34",
     "source": "BSE",
