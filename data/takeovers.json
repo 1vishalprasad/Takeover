@@ -1,5 +1,27 @@
 [
   {
+    "id": "BSE_e021aa00-8b32-4302-aacf-ab80ce94444c",
+    "date": "2026-12-18 13:24:30",
+    "source": "BSE",
+    "symbol": "509917",
+    "company": "Technojet Consultants Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "Technojet Consultants Ltd - 509917 - Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E021AA00-8B32-4302-AACF-AB80CE94444C-132426.pdf"
+  },
+  {
+    "id": "BSE_885a05cf-de7a-4d0e-8001-0973c1bf6b88",
+    "date": "2026-12-18 13:24:18",
+    "source": "BSE",
+    "symbol": "509782",
+    "company": "Oseaspre Consultants Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "Oseaspre Consultants Ltd - 509782 - Corrigendum to Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/885A05CF-DE7A-4D0E-8001-0973C1BF6B88-132410.pdf"
+  },
+  {
     "id": "BSE_d66389bf-b26e-4187-901d-cbd0e49a2f72",
     "date": "2026-12-18 11:24:33",
     "source": "BSE",
