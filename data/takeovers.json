@@ -1,5 +1,27 @@
 [
   {
+    "id": "BSE_7a55cfe7-383d-43ee-8a6a-ef764f9faf91",
+    "date": "2026-12-19 11:14:19",
+    "source": "BSE",
+    "symbol": "523151",
+    "company": "OTCO International Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "OTCO International Ltd - 523151 - Public Announcement In Respect Of The Open Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/af32614d-898c-4958-a8c2-88820d40400e.pdf"
+  },
+  {
+    "id": "BSE_3220cdc9-61b3-4873-94f3-cd68f4bf83ee",
+    "date": "2026-12-19 11:05:20",
+    "source": "BSE",
+    "symbol": "523151",
+    "company": "OTCO International Ltd",
+    "stage": "PA",
+    "category": "Company Update",
+    "headline": "OTCO International Ltd - 523151 - Open Offer - Public Announcement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3220CDC9-61B3-4873-94F3-CD68F4BF83EE-110509.pdf"
+  },
+  {
     "id": "BSE_e5a5877e-3db0-4b91-ac88-897c9a298814",
     "date": "2026-12-19 10:57:47",
     "source": "BSE",
