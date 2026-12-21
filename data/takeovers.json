@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_9bb2dd9a-d82c-4df0-9358-cedc13c6b33e",
+    "date": "2026-12-21 12:42:08",
+    "source": "BSE",
+    "symbol": "531661",
+    "company": "Hittco Tools Ltd",
+    "stage": "Open Offer",
+    "category": "Company Update",
+    "headline": "Hittco Tools Ltd - 531661 - Updates on Open Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/9BB2DD9A-D82C-4DF0-9358-CEDC13C6B33E-124153.pdf"
+  },
+  {
     "id": "BSE_7a55cfe7-383d-43ee-8a6a-ef764f9faf91",
     "date": "2026-12-19 11:14:19",
     "source": "BSE",
@@ -20,39 +31,6 @@
     "category": "Company Update",
     "headline": "OTCO International Ltd - 523151 - Open Offer - Public Announcement",
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/3220CDC9-61B3-4873-94F3-CD68F4BF83EE-110509.pdf"
-  },
-  {
-    "id": "BSE_e5a5877e-3db0-4b91-ac88-897c9a298814",
-    "date": "2026-12-19 10:57:47",
-    "source": "BSE",
-    "symbol": "509917",
-    "company": "Technojet Consultants Ltd",
-    "stage": "LOF",
-    "category": "Company Update",
-    "headline": "Technojet Consultants Ltd - 509917 - Letter of Offer",
-    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E5A5877E-3DB0-4B91-AC88-897C9A298814-105733.pdf"
-  },
-  {
-    "id": "BSE_339dd481-6111-4910-ac37-50c75c3ad6c7",
-    "date": "2026-12-19 10:47:48",
-    "source": "BSE",
-    "symbol": "509782",
-    "company": "Oseaspre Consultants Ltd",
-    "stage": "LOF",
-    "category": "Company Update",
-    "headline": "Oseaspre Consultants Ltd - 509782 - Letter of Offer",
-    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/339DD481-6111-4910-AC37-50C75C3AD6C7-104731.pdf"
-  },
-  {
-    "id": "BSE_e33f7548-8beb-454d-bfe5-298bd32eeeef",
-    "date": "2026-12-19 10:41:04",
-    "source": "BSE",
-    "symbol": "517356",
-    "company": "ACI Infocom Ltd",
-    "stage": "Post-Offer",
-    "category": "Company Update",
-    "headline": "ACI Infocom Ltd - 517356 - Post Offer Advertisement",
-    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/E33F7548-8BEB-454D-BFE5-298BD32EEEEF-104048.pdf"
   },
   {
     "id": "BSE_81cef42c-2af0-43e4-9110-f1ab41bb5a53",
