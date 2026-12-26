@@ -1,5 +1,38 @@
 [
   {
+    "id": "BSE_433ba8d4-ce73-4595-8882-e21360fb2c3d",
+    "date": "2026-12-26 12:06:53",
+    "source": "BSE",
+    "symbol": "544398",
+    "company": "Kenrik Industries Ltd",
+    "stage": "LOF",
+    "category": "Company Update",
+    "headline": "Kenrik Industries Ltd - 544398 - Post Offer Advertisement & Second Corrigendum to the Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/433BA8D4-CE73-4595-8882-E21360FB2C3D-120647.pdf"
+  },
+  {
+    "id": "BSE_6d47f223-7ffe-4940-986a-aa20f089da22",
+    "date": "2026-12-26 11:30:10",
+    "source": "BSE",
+    "symbol": "509782",
+    "company": "Oseaspre Consultants Ltd",
+    "stage": "IDC",
+    "category": "Company Update",
+    "headline": "Oseaspre Consultants Ltd - 509782 - Outcome Of Meeting Of Committee Of Independent Directors For Open Offer Of Oseaspre Consultants Limited (BSE Code: 509782)",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/b28e8f92-d70d-433c-8f70-6f4da431d9d8.pdf"
+  },
+  {
+    "id": "BSE_29e3db10-ec57-4aeb-949e-bb2572f9819d",
+    "date": "2026-12-26 11:27:13",
+    "source": "BSE",
+    "symbol": "509917",
+    "company": "Technojet Consultants Ltd",
+    "stage": "IDC",
+    "category": "Company Update",
+    "headline": "Technojet Consultants Ltd - 509917 - Outcome Of Meeting Of Committee Of Independent Directors For Open Offer Of Technojet Consultants Limited (BSE Code: 509917)",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/0dcfa13d-de8e-494f-aaf0-4db9844217fc.pdf"
+  },
+  {
     "id": "BSE_07d7ce12-3f27-47e7-a925-0282fbf11b22",
     "date": "2026-12-26 10:48:46",
     "source": "BSE",
