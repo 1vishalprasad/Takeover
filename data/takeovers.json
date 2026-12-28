@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_7a5ffa03-49ad-42ea-9f87-2d708b1179c2",
+    "date": "2026-12-28 19:28:57",
+    "source": "BSE",
+    "symbol": "543444",
+    "company": "Fabino Enterprises Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Fabino Enterprises Ltd - 543444 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/7A5FFA03-49AD-42EA-9F87-2D708B1179C2-192835.pdf"
+  },
+  {
     "id": "BSE_5ce8f168-b023-42ba-864b-7e5147a3a7be",
     "date": "2026-12-28 18:59:19",
     "source": "BSE",
