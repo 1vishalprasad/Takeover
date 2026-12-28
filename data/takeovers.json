@@ -1,5 +1,16 @@
 [
   {
+    "id": "BSE_ecf2de22-789b-4a65-960c-f763174dc9fd",
+    "date": "2026-12-28 15:17:20",
+    "source": "BSE",
+    "symbol": "523151",
+    "company": "OTCO International Ltd",
+    "stage": "DPS",
+    "category": "Company Update",
+    "headline": "OTCO International Ltd - 523151 - Detailed Public Statement",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/ECF2DE22-789B-4A65-960C-F763174DC9FD-151654.pdf"
+  },
+  {
     "id": "BSE_902d517d-6144-407f-948b-22ba1d7645d7",
     "date": "2026-12-28 13:41:18",
     "source": "BSE",
