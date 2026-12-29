@@ -1,5 +1,27 @@
 [
   {
+    "id": "BSE_6ff37449-1d90-4626-b391-988253fbc51c",
+    "date": "2026-12-29 14:06:32",
+    "source": "BSE",
+    "symbol": "543992",
+    "company": "Yatra Online Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Yatra Online Ltd - 543992 - Draft Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/6FF37449-1D90-4626-B391-988253FBC51C-140625.pdf"
+  },
+  {
+    "id": "BSE_a74dcee3-b982-4d9a-8c71-dac5baf52fa0",
+    "date": "2026-12-29 13:35:55",
+    "source": "BSE",
+    "symbol": "543444",
+    "company": "Fabino Enterprises Ltd",
+    "stage": "DLOF",
+    "category": "Company Update",
+    "headline": "Fabino Enterprises Ltd - 543444 - Draft Letter of Offer (Updated)",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/A74DCEE3-B982-4D9A-8C71-DAC5BAF52FA0-133539.pdf"
+  },
+  {
     "id": "BSE_f97b75a5-649a-4fdb-95b3-6e83dd15ea0d",
     "date": "2026-12-29 12:23:05",
     "source": "BSE",
@@ -86,6 +108,17 @@
     "category": "Company Update",
     "headline": "Oseaspre Consultants Ltd - 509782 - Recommendations of the Committee of Independent Directors (IDC)",
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/2DAA0F40-F01F-42D1-9BED-CA4C65935C9A-131204.pdf"
+  },
+  {
+    "id": "BSE_433ba8d4-ce73-4595-8882-e21360fb2c3d",
+    "date": "2026-12-26 12:06:53",
+    "source": "BSE",
+    "symbol": "544398",
+    "company": "Kenrik Industries Ltd",
+    "stage": "LOF",
+    "category": "Company Update",
+    "headline": "Kenrik Industries Ltd - 544398 - Post Offer Advertisement & Second Corrigendum to the Letter of Offer",
+    "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/433BA8D4-CE73-4595-8882-E21360FB2C3D-120647.pdf"
   },
   {
     "id": "BSE_6d47f223-7ffe-4940-986a-aa20f089da22",
