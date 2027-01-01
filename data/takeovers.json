@@ -33,6 +33,17 @@
     "pdf_url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/578B773B-B60C-47C9-A969-8957D80815D4-160809.pdf"
   },
   {
+    "id": "SEBI_8f20558813c8",
+    "date": "2026-12-30 00:00:00",
+    "source": "SEBI",
+    "symbol": "SEBI-SAST",
+    "company": "Yes Bank Limited",
+    "stage": "Open Offer",
+    "category": "SEBI Takeovers",
+    "headline": "Yes Bank Limited",
+    "pdf_url": "https://www.sebi.gov.in/filings/takeovers/dec-2026/yes-bank-limited_106598.html"
+  },
+  {
     "id": "BSE_d30a2a60-3259-4b1e-a199-277de19b91a3",
     "date": "2026-12-28 16:04:14",
     "source": "BSE",
